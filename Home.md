@@ -1,5 +1,5 @@
 
-# Welcome to the Docker-Tutorial tutorial!
+# Welcome to the Docker tutorial!
 
 ### This tutorial has been created by watching and going through [Udemy course link](https://www.udemy.com/course/docker-mastery)
 
