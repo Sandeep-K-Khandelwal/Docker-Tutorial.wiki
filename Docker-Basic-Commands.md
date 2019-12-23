@@ -1,0 +1,2 @@
+* `docker version` - Display installed docker client and server(engine) version information
+* `docker info` - Display system wide information regarding installation. Information displayed includes the kernel version, number of containers and images
