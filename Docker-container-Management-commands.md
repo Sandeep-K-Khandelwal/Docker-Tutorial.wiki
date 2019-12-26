@@ -7,7 +7,7 @@
          * Gives it a virtual IP on a private network inside Docker engine
          * Opens up port 80 on host and forward to port 80 in container (specified using `--publish` or `-p`). If no port mapping is specified then no port will be opened in container
          * Starts container by using the `nginx -T` command. Use CMD in the image Dockerfile is no command is specified while starting container
-         * `--detatch` or `-d` option is for detached mode. If not specified then container will start running in attached mode (log will be displayed in the command output)
+         * `--detatch` or `-d` option is for detached mode. If not specified then container will start running in attached/foreground mode (log will be displayed in the command output). If `-d` option is specified then container will run in background and will return to command prompt
 * `docker container ls` 
    * Display all running containers
    * Use `docker container ls -a` to display all running and stopped containers
