@@ -1,13 +1,13 @@
 * `docker container run` 
    * Starts a container from an image
-      * `docker container run --publish 80:80 --name webhost -d nginx:1.11 nginx -T`
+      * `docker container run --publish 80:80 --name webhost --detatch nginx:1.11 nginx -T`
          * Looks for the image in image cache. Use the image from the cache if found else look into remote image repository (defaults to Docker Hub)
          * Use from cache/Download from image registry, the nginx image of specified version 1.11 (latest version if not specified any version)
          * Create new container with name webhost (specified as `--name`) based on the image and prepares to start. User random name if no name is specified using `--name`
          * Gives it a virtual IP on a private network inside Docker engine
-         * Opens up port 80 on host and forward to port 80 in container (specified using `--publish`). If no port mapping is specified then no port will be opened in container
+         * Opens up port 80 on host and forward to port 80 in container (specified using `--publish` or `-p`). If no port mapping is specified then no port will be opened in container
          * Starts container by using the `nginx -T` command. Use CMD in the image Dockerfile is no command is specified while starting container
-         * `-d` option is for detached mode. If not specified then container will start running in attached mode (log will be displayed in the command output)
+         * `--detatch` or `-d` option is for detached mode. If not specified then container will start running in attached mode (log will be displayed in the command output)
 * `docker container ls` 
    * Display all running containers
    * Use `docker container ls -a` to display all running and stopped containers
