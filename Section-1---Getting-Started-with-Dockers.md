@@ -13,3 +13,13 @@ With Nginx Docker image -
 
 * We can pull Nginx image on Windows platform and run Nginx container even Nginx software itself is not supported on Windows
 * We just need to run Nginx container from Nginx image in order to use it. We need not to worry about downloading and installing Ngninx installer and take care of other dependencies 
+
+***
+
+Docker community edition is available for almost all platforms including 
+* Windows
+* Mac
+* Linux
+
+Please note that Hyper-V should be enabled on platform for Docker engine to work
+
