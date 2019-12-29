@@ -5,5 +5,5 @@
 * By adding `--name=meaningful_name` argument during `docker run` command, we can specify our own name to the containers
 * A Docker container can be identified by following three ways. All Docker commands accept all three methods for specifying Docker container -
    * 64 character length UUID
-   * 6 character length short UUID (initial 6 characters of actual 64 length UUID)
+   * 12 character length short UUID (initial 12 characters of actual 64 length UUID)
    * Container name
