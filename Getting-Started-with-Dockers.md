@@ -29,3 +29,4 @@ Please note that Hyper-V should be enabled on platform for Docker engine to work
 * [Listing, Starting, Stopping and Removing containers
 ](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Listing,-Stopping-and-Removing-containers)
 * [Docker container exec command](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Docker-container-exec)
+* [Importance of IT flag](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Importance-of-IT-flag)
