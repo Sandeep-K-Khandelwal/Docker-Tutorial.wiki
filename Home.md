@@ -10,3 +10,4 @@
 * [Container Identification](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Container-Identification)
 * [Port Binding](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Port-Binding)
 * [Attach and Detached mode](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Attach-and-Detached-mode)
+* [Listing, Stopping and Removing containers](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Listing,-Stopping-and-Removing-containers)
