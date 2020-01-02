@@ -1,0 +1,1 @@
+* `--rm` option while starting a container using `run` command will remove the container once container exit
