@@ -62,6 +62,11 @@
       * Size
       * etc.
    * `docker image inspect <ImageId/ImageName>` command allows us see all the information associated with docker image. `--format` option can be used to find specific details about an image
+
+* **Pruning Docker Images**
+   * `docker image prune` command allows us to prune Docker images
+   * By default, the above command will only cleanup dangling images. A dangling image is an image without tags and not referenced by any container
+   * `docker image prune -a` will prune all images not referenced by any container
    
 
 
