@@ -19,3 +19,10 @@
          * CMD | ENTRYPOINT | ENV | EXPOSE
          * LABEL | ONBUILD | USER | VOLUME | WORKDIR
 
+* **Layers of Docker image**
+   * A Docker image is built up from a series of layers
+   * Each layer represents an instruction in the image's Dockerfile
+   * The major difference between a container and an image is the top writable layer
+   * All writes to the container that add new or modify existing data are stored in this writable layer
+   * Keep as many low as possibly layers in Docker image to save storage as well as to increase performance
+
