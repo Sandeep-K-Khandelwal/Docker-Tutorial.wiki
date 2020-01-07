@@ -67,6 +67,14 @@
    * `docker image prune` command allows us to prune Docker images
    * By default, the above command will only cleanup dangling images. A dangling image is an image without tags and not referenced by any container
    * `docker image prune -a` will prune all images not referenced by any container
+
+* **Flattening Docker Images**
+   * In a generic scenario, the more the layers an image has, the more the size of the image
+   * Some of the image size goes from 5 GB to 10 GB
+   * Flattening an image to single layer can help reduce the overall size of the image
+   * One of the approach to flatten the image is to export the container into a tar file and then import the tar file to make an image
+      * `docker export <imageId/imageName> > <fileName>.tar`
+      * `cat <fileName>.tar | docker import - <newImageName>:<tagName>`
    
 
 
