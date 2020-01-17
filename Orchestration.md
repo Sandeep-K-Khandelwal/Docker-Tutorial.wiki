@@ -25,8 +25,10 @@
         * A service is a definition of tasks to be executed on Manager or Worker nodes
         * A service is created on Manager node using `docker service create --name <service_name> --replicas <num_of_replicas> <image name>`
         * `docker service ls` will list of the services running in Swarm
-        * `docker service ps <service name>` will provide the status of the service
+        * `docker service ps <service name>` will provide the status of the service, the node on which the containers/tasks are running
         * `docker service rm <service name>` will remove service. All the container will be stopped once the service is removed
-      
+        * Docker scale 
+          * `docker service scale <service name>=<number of new tasks>` can be used to scale up or down the number of tasks associated with multiple service. We can defined multiple services to be scaled up or down in `scale` command
+          * `docker service update --replicas <number of replicas> <service name>` can be used to scale up or down the number of tasks associated with only one service. We can specify only one service to be scaled up or down in `update` command
 
 
