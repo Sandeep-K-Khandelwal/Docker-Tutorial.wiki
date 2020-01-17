@@ -31,4 +31,12 @@
           * `docker service scale <service name>=<number of new tasks>` can be used to scale up or down the number of tasks associated with multiple service. We can defined multiple services to be scaled up or down in `scale` command
           * `docker service update --replicas <number of replicas> <service name>` can be used to scale up or down the number of tasks associated with only one service. We can specify only one service to be scaled up or down in `update` command
 
+      * **Replicated and Global Service** 
+         * For a replicated service we specify the number of identical tasks we want to run. Those tasks will be assigned on nodes randomly - `docker service create --name <service_name> --replicas <num_of_replicas> <image name>`
+        * Global Service 
+           * A global service is a service that runs one task on every node
+           * Each time we add a node to the swarm, the orchestrator creates a task and the scheduler assigns the task to the node
+           * `docker service create --name <service_name> --mode global <image name>`
+
+
 
