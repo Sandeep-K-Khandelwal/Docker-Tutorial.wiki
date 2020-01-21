@@ -44,3 +44,12 @@
          * `docker node update --availability drain <node name>` - Used to drain a node from cluster
          * `docker node update --availability active <node name>` - Used to make a node active in cluster
 
+* **Docker Inspect**
+   * `docker inspect` command can be used to get detailed information about Docker objects
+   * `docker inspect` can provide the information about following objects 
+     * Docker Containers
+     * Docker Networks
+     * Docker Volumes
+     * Docker Swarm Services
+     * Docker Swarm Nodes
+
