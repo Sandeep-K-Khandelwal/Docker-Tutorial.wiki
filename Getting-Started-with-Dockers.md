@@ -1,11 +1,11 @@
 **Docker Introduction** - 
+* Docker is an open platform, once we build a Docker container, we can run it anywhere, say it in Windows, Linux, Mac whether on Laptop, Data Center or in Cloud wherever Docker is supported 
+* It follows the build once, run anywhere approach
 * Developer point of view - 
-   * Docker is an open source platform, once we build a Docker container, we can run it anywhere, say it in Windows, Linux, Mac whether on Laptop, Data Center or in Cloud wherever Docker is supported 
-   * It follows the build once, run anywhere approach
-   * Developer no need to worry about porting the software on different platforms and have to deal with dependency issues. They can just create a Docker image of the software and have all the dependencies packaged in the same Docker image. Once the image is created, it can be pulled on any Docker supported platform, start the container from the image and user can start using software
+   * Developer no need to worry about porting the software on different platforms and have to deal with dependency issues. Developers can just create a Docker image of the software and have all the dependencies packaged in the same Docker image. Once the image is created, it can be pulled on any Docker supported platform, container can be started from the image and user can start using the software
 
 * User point of view - 
-   * User no need to worry about downloading the installer, install it and take care of all dependencies and fix them one by one. User can just pull the required software Docker image, run container from the image and start using the software
+   * User need not to worry about downloading the installer, installing it and take care of all the dependencies and fix them one by one. User can just pull the required software Docker image, run container from the image and start using the software
 
 Consider the example of Nginx docker image. Nginx software is not supported on Windows platform and to install Nginx on supported platform, we need to download and install Nginx installer as well as take care of all dependencies. 
 
