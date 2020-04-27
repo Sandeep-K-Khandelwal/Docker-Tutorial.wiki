@@ -20,4 +20,4 @@ Docker community edition is available for almost all platforms including
 * Mac
 * Linux
 
-Please note that Hyper-V and Containers should be enabled on Windows platform for Docker engine to work
+Please note that _**Hyper-V**_ and _**Containers**_ should be enabled on Windows platform for Docker engine to work
