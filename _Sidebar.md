@@ -11,7 +11,6 @@
   * [Disk Usage Metrics for Docker Components](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Disk-Usage-Metrics-for-Docker-Components)
   * [Automatically Delete Container on Exit](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Automatically-Delete-Container-on-Exit)
 * [Image Creation, Management and, Registry](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Image-Creation,-Management,-and-Registry)
-  * [Working with Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Working-with-Docker-Images)
   * [Overview of Dockerfile](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-Dockerfile)
   * [Overview of `COPY` and `ADD`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-COPY-and-ADD)
   * [Overview of `EXPOSE`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Expose-Instruction)
