@@ -1,6 +1,4 @@
-* [Working with Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Working-with-Docker-Images)
-* [Overview of Dockerfile](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-Dockerfile)
-* [Overview of `COPY` and `ADD`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-COPY-and-ADD)
-* [Overview of `EXPOSE`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Expose-Instruction)
-* [Overview of `HEALTHCHECK`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-HEALTHCHECK)
-* [Overview of `ENTRYPOINT`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-ENTRYPOINT)
+* Every Docker container is based on a image
+* Docker can build images automatically by reading instructions from a Dockerfile
+* A Dockerfile is a text document that contains all the commands a user should call on the command line to assemble an image
+* `docker build` command is used to build the Docker image from Dokckerfile
