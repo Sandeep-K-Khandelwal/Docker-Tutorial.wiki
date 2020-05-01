@@ -18,3 +18,4 @@
   * [Overview of `ENTRYPOINT`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-ENTRYPOINT)
   * [Tagging Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Tagging-Docker-Images)
   * [Docker Commit](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Docker-Commit)
+  * [Layers of Docker image](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Layers-of-Docker-image)
