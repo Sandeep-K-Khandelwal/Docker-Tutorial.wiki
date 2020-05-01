@@ -16,3 +16,4 @@
   * [Overview of `EXPOSE`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Expose-Instruction)
   * [Overview of `HEALTHCHECK`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-HEALTHCHECK)
   * [Overview of `ENTRYPOINT`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-ENTRYPOINT)
+  * [Tagging Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Tagging-Docker-Images)
