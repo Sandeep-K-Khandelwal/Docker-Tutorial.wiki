@@ -19,3 +19,4 @@
   * [Tagging Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Tagging-Docker-Images)
   * [Docker Commit](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Docker-Commit)
   * [Layers of Docker image](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Layers-of-Docker-image)
+  * [Managing images with CLI](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Managing-images-with-CLI)
