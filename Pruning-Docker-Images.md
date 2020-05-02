@@ -1,0 +1,1 @@
+* `docker image prune` allows us to clean up unused images.
