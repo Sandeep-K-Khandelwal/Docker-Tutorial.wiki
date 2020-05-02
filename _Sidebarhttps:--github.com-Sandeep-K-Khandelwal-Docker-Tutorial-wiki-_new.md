@@ -22,3 +22,4 @@
   * [Managing images with CLI](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Managing-images-with-CLI)
   * [Inspecting Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Inspecting-Docker-Images)
   * [Pruning Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Pruning-Docker-Images)
+  * [Flattening Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Flattening-Docker-Images)
