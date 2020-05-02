@@ -23,3 +23,4 @@
   * [Inspecting Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Inspecting-Docker-Images)
   * [Pruning Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Pruning-Docker-Images)
   * [Flattening Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Flattening-Docker-Images)
+  * [Overview of Docker Registries](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-Docker-Registries)
