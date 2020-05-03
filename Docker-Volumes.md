@@ -11,3 +11,7 @@
 * A given volume can be mounted into multiple containers simultaneously
 * When no running container is using a volume, the volume is still available to Docker and is not removed automatically
 * When you mount a volume, it may be named or anonymous. Anonymous volumes are not given an explicit name when they are first mounted into container, so Docker gives them a random name that is guaranteed to be unique within a Docker host
+
+* Create and attach Volume
+  * `docker volume create <volume_name>`
+  * `docker run -d -v <volume_name>:<mount dir in container> <image name>`
