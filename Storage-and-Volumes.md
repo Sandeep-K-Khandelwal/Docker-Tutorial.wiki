@@ -22,3 +22,8 @@
   * Object storage is a data storage architecture that manages data as objects as opposed to blocks of storage 
   * An object is defined as a data (file) along with all it's metadata which is combined together as an object 
   * This object is given an ID which is calculated from the content of the object (from the data and metadata). Application then can call object with the unique object ID
+
+**Change storage driver**
+  * We can change storage driver of Docker
+  * When storage driver is changed, the Docker containers running with previous storage driver and the folder used by previous storage driver will be inaccessible
+  * Each storage driver store the data in a different directory and in different format
