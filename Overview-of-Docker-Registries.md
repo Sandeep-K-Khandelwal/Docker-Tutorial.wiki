@@ -11,5 +11,6 @@
     * Push the image - `docker push <Registry_URL>/<Repo_Name:Tag_Name>`
   * Pull an Image
     * `docker pull <Registry_URL>/<Repo_Name:Tag_Name>`
+* You need to login to respective registry in order to push the images to registry
 
 
