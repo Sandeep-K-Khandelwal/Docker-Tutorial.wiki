@@ -27,3 +27,9 @@
   * We can change storage driver of Docker
   * When storage driver is changed, the Docker containers running with previous storage driver and the folder used by previous storage driver will be inaccessible
   * Each storage driver store the data in a different directory and in different format
+  * Device Mapper - It is going to be deprecated and should be avoided to use
+    * The device mapper is a a framework provided by the Linux kernel for mapping physical block devices onto higher level virtual block devices
+    * Device mapper creates logical devices on top of physical block devices and provides features like RAID, encryption, Cache and others
+    * two mode of Device mapper storage driver 
+      * loop-lvm mode - This use loopback mechanism which is generally slower and that is the reason it should be used only 
+      * direct-lvm mode - This is much faster and should be used in the production
