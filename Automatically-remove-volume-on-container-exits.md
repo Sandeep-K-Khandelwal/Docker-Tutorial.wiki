@@ -1,0 +1,3 @@
+* Whenever container is created with `-dt` flag and if the main process completes/stops, then container goes into exited stage
+* We can see list of all containers (running and exited) using `docker ps -a` command  
+* Many a times, container performs a job and we want container to automatically get deleted when it get exited. This can be achieved using `--rm` option. This `--rm` option will delete the associated volume as well
