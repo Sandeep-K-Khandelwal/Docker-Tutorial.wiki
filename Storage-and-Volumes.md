@@ -31,5 +31,5 @@
     * The device mapper is a a framework provided by the Linux kernel for mapping physical block devices onto higher level virtual block devices
     * Device mapper creates logical devices on top of physical block devices and provides features like RAID, encryption, Cache and others
     * two mode of Device mapper storage driver 
-      * loop-lvm mode - This use loopback mechanism which is generally slower and that is the reason it should be used only 
+      * loop-lvm mode - This use loopback mechanism which is generally slower and that is the reason it should be used only in the testing environment 
       * direct-lvm mode - This is much faster and should be used in the production
