@@ -23,4 +23,8 @@
     * Containers can be attached and detached from user defined bridge network on fly 
     * Each user defined network creates a configurable bridge 
     * Linked containers on the default bridge share environment variables
+
+* Host network
+  * This driver removes the network isolation between Docker host and the Docker containers to use the host's networking directly 
+  * If we run a container which bind to port 80 and you use host networking, the container's application will be available on port 80 on host's IP. There is no need to explicitly publish the port while running the container.
     
