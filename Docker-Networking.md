@@ -36,4 +36,9 @@
 * Publish all ports of a container 
   * We use `-p` option to publish ports from container to host. This is also called Publish list and it publishes only the list of ports specified 
   * We can use `-P` option to publish all exposed ports of a container to host. This is also referred as publish all as it publishes exposed ports of a container to random port on host
+
+* Legacy approach for linking containers 
+  * `--link` option can be used to link one container with another network in such a way that newly container can access the linked container by name
+  * This is similar to user defined bridge network where one container can access a another container by name
+  * `docker container --link <container name:container alias> --run <new container name>` - In this command new container can access linked container by its alias name specified 
     
