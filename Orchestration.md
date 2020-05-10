@@ -13,18 +13,18 @@
      * Elastic Container Service (AWS ECS)
      * There are various container orchestration platforms available like EKS
 * **Docker Swarm**
-   * Docker Swarm is container orchestration tool which is natively supported by Docker
+   * Docker Swarm is a container orchestration tool which is natively supported by Docker
    * Initializing Docker Swarm
       * A node is an instance of the Docker engine participating in the Swarm
       * To deploy your application to Swarm, you submit a service definition to a **Manager node**
       * The **Manager node** dispatches units of work called tasks to **Worker nodes**
       * **Manager node** command - `docker swarm init --advertise-addr <MANAGER-NODE-IP>`
       * **Worker node** command - `docker swarm join --token <MANAGER-TOKEN> <MANAGER-NODE-IP:PORT-NUMBER>`
-         * The command to join Manager node will be provided by Manager itself at the time of initialization
+         * The command for worker node to join Manager node will be provided by Manager itself at the time of initialization
       * **Service** 
         * A service is a definition of tasks to be executed on Manager or Worker nodes
         * A service is created on Manager node using `docker service create --name <service_name> --replicas <num_of_replicas> <image name>`
-        * `docker service ls` will list of the services running in Swarm
+        * `docker service ls` will give the list os services running in Swarm
         * `docker service ps <service name>` will provide the status of the service, the node on which the containers/tasks are running
         * `docker service rm <service name>` will remove service. All the container will be stopped once the service is removed
         * Docker scale 
