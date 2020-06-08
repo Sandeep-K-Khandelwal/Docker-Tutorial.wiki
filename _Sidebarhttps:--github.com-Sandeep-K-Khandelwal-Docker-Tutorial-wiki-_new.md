@@ -25,3 +25,4 @@
   * [Flattening Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Flattening-Docker-Images)
   * [Overview of Docker Registries](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-Docker-Registries)
   * [Apply Filters for Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Apply-Filters-for-Docker-Images)
+* [Storage and Volumes](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Storage-and-Volumes)
