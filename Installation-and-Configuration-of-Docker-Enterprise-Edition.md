@@ -18,3 +18,22 @@
   * 5 GB of free disk space for the /var partition for manager nodes
   * 500 MB of free disk space for the /var partition for worker nodes
   * `docker container run --rm -it --name ucp -v /var/run/docker.sock:/var/run/docker.sock docker/ucp:3.1.4 install --host-address <Host IP Address> --force-minimums`
+
+**Universal Control Plane (UCP) - Access control**
+* Docker UCP allows us to provide granular access control. This can help to define the rule like who can create and edit container resources in Swarm etc.
+* The granular access control is defined with the help of Subject, Role, Collection and Grant
+  * Subject 
+     * A Subject represents a user, TEAM or organization
+     * A subject in turn granted an appropriate role 
+     * User - Individual User
+     * Organization - A group of users that share a specific set of permissions, defined by the role of the organization 
+     * TEAM - A group of users that share a specific set of permissions in an organization.  A TEAM exists only as part of the organization 
+  * Role - A role is a permitted set of operations that you can assign to a specific subject and collection
+  * Collection - Docker EE enables controlling access to Swarm resources using collections. Swarm resources that can be placed into a collection include:
+    * Physical or Virtual node
+    * Containers
+    * Services
+    * Networks
+    * Volumes 
+    * Secrets 
+    * Application configs 
