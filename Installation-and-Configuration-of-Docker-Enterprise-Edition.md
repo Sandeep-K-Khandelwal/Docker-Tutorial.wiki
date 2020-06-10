@@ -38,3 +38,19 @@
     * Secrets 
     * Application configs 
   * Grant - Grant is used to define mapping between Subject, Role and collection 
+
+**Docker Trusted Registry (DTR)**
+  * DTR is enterprise grade image storage solution from Docker 
+  * DTR provided many features for enterprise level container management 
+    * Security Scanning
+    * Single Sign-on 
+    * Image signing 
+    * Built-in access control
+    * Caching images 
+  * DTR is containerized application that runs on UCP cluster
+  * DTR has following minimum system requirement 
+    * 16GB of RAM node running DTR
+    * 2 vCPUs for nodes running DTR
+    * 10GB of free disk space 
+    * To install DTR, the node should be worker node managed by UCP. Also the node should have fixed hostname 
+    * Installation command - `docker run -it --rm docker/dtr install --ucp-node node01 --ucp-username admin --ucp-url https://159.89.168.70 --ucp-insecure-tls`
