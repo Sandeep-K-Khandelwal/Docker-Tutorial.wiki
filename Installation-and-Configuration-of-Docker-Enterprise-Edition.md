@@ -60,3 +60,8 @@
     * The backup command only creates backup of configurations and image metadata
     * It doesn't backup user and organizations. Users and organizations could be backed up during UCP backup 
     * It also doesn't backup images stored in the registry 
+
+**Routing Mesh**
+  * There could be multiple node in Swarm cluster 
+  * When creating a service, the task can be assigned to any nodes depending on various factors 
+  * Routing mesh enable each node in the Swarm cluster to accept connections on the published ports for any service running in the Swarm cluster even if there is no task running on that node
