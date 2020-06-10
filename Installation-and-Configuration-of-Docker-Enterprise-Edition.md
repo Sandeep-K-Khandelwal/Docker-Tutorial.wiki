@@ -37,3 +37,4 @@
     * Volumes 
     * Secrets 
     * Application configs 
+  * Grant - Grant is used to define mapping between Subject, Role and collection 
