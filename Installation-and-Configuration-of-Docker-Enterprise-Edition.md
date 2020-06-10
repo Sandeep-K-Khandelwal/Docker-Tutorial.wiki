@@ -54,3 +54,9 @@
     * 10GB of free disk space 
     * To install DTR, the node should be worker node managed by UCP. Also the node should have fixed hostname 
     * Installation command - `docker run -it --rm docker/dtr install --ucp-node node01 --ucp-username admin --ucp-url https://159.89.168.70 --ucp-insecure-tls`
+  * DTR Backup
+    * Docker DTR has backup command that allows us to take the backup
+    * The backup command doesn't cause any downtime for DTR, so we can take frequent backup without affecting users 
+    * The backup command only creates backup of configurations and image metadata
+    * It doesn't backup user and organizations. Users and organizations could be backed up during UCP backup 
+    * It also doesn't backup images stored in the registry 
