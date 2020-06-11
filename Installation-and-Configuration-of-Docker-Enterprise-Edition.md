@@ -83,7 +83,7 @@
 **Immutable tags in DTR**
   * By default users with READ and WRITE access to the repository can push same tag multiple times to that repository 
   * To prevent tags being overwritten, you can configure a repository to be immutable 
-  * Once configured, DTR will not allow anyone else to push the
+  * Once configured, DTR will not allow anyone else to push another image tag with same name
 
 **Routing Mesh**
   * There could be multiple node in Swarm cluster 
