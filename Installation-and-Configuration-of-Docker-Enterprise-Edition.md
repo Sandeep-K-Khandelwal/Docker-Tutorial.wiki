@@ -61,6 +61,13 @@
     * It doesn't backup user and organizations. Users and organizations could be backed up during UCP backup 
     * It also doesn't backup images stored in the registry 
 
+**Docker Trusted Registry (DTR) - Storage Driver**
+  * By default, DTR stores images on the file system of the node where it is running
+  * You can configure DTR to use an external storage backend for improved performance and high availability
+  * Supported storage systems
+    * Local - NFS, Bind mount, Volume
+    * Cloud - AWS S3, Azure, Google Cloud, Openstack Swift
+
 **Routing Mesh**
   * There could be multiple node in Swarm cluster 
   * When creating a service, the task can be assigned to any nodes depending on various factors 
