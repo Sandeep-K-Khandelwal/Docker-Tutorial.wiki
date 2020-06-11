@@ -85,6 +85,13 @@
   * To prevent tags being overwritten, you can configure a repository to be immutable 
   * Once configured, DTR will not allow anyone else to push another image tag with same name
 
+**DTR Caching**
+  * The further away you are from the geographical location where DTR is deployed, the longer it will take to pull and push images 
+  * This happens because file being transferred from DTR to your machine need to travel a longer distance, across multiple networks
+  * To decrease the time to pull the image, you can deploy DTR caches geographically close to users
+  * Caches are transparent to users, since users still login and pull images using the DTR URL address, DTR checks if users are authorized to pull the images and redirect the request to cache
+  * The machine that has Cache need to install only Docker Engine. It's not required to install UCP or DTR on that machine
+
 **Routing Mesh**
   * There could be multiple node in Swarm cluster 
   * When creating a service, the task can be assigned to any nodes depending on various factors 
