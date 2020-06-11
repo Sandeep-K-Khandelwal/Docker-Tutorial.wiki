@@ -68,6 +68,18 @@
     * Local - NFS, Bind mount, Volume
     * Cloud - AWS S3, Azure, Google Cloud, Openstack Swift
 
+**Docker Trusted Registry (DTR) - High Availability**
+  * DTR is designed to scale horizontally as your usage increase. You can add more replicas to make DTR scale to your demand and for high availability 
+  * All DTR replica run same set of services and changes to their configurations are automatically propagated to other replicas. A replica can be added using `docker run -it --rm docker/dtr join --ucp-insecure-tls`
+  * If your DTR deployment has only single replica, you can continue using the local filesystem to store Docker images 
+  * If your DTR deployment has multiple replicas, for high availability, you need to ensure that all replicas are using the same storage backend
+  * DTR also exposes various endpoints to access if replica is healthy or not 
+    * `_ping` - Check if DTR replica is healthy and returns a simple JSON response. This is useful for load balancing and other automated health check tasks. `curl -k https://142.93.213.134/_ping`
+    * `/api/v0/meta/cluster_status` - Returns extensive information of all DTR replicas. `curl -ksl -u admin:88DBJTWmxMCL6J9KpfgpGBq5UvsMfxL1 https://142.93.213.134/api/v0/meta/cluster_status`
+  * To have high availability on UCP and DTR we need to have 3 dedicates nodes to install UCP and DTR
+  * When a replica fails, the number of failures tolerated by your cluster decreases. Don't leave that replica offline for long 
+  * Adding too many replicas to the cluster might also lead to performance degradation, as data need to be replicated across all replicas 
+
 **Routing Mesh**
   * There could be multiple node in Swarm cluster 
   * When creating a service, the task can be assigned to any nodes depending on various factors 
