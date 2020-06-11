@@ -92,6 +92,14 @@
   * Caches are transparent to users, since users still login and pull images using the DTR URL address, DTR checks if users are authorized to pull the images and redirect the request to cache
   * The machine that has Cache need to install only Docker Engine. It's not required to install UCP or DTR on that machine
 
+**Orchestrator types in UCP**
+  * Docker UCP supports both Swarm and Kubernetes 
+  * When you add a node to a cluster, the node's workload are managed by default orchestrator, either Swarm or  Kubernetes
+  * When we install Docker enterprise, new nodes are managed by Docker Swarm but can be changed to Kubernetes
+  * We can change the orchestrator of node to Swarm, K8 or Mixed
+  * The mixed type enables workloads to be scheduled K8 and Swarm both on the same node
+  * When we change the orchestrator type of node, existing workloads are evicted, and they are not migrated to new orchestrator automatically.
+
 **Routing Mesh**
   * There could be multiple node in Swarm cluster 
   * When creating a service, the task can be assigned to any nodes depending on various factors 
