@@ -17,6 +17,17 @@
 **Integrating UCP with LDAP**
   * UCP can be integrated with LDAP as well as SAML for authorization and authentication
 
+**Linux namespaces**
+  * Docker use the namespace to provide an isolated environment for containers 
+  * The namespace provides a layer of isolation. Each aspect of a container runs in a separate namespace and its access is limited to that namespace 
+  * Currently Linux provides six different types of namespaces
+    * Interprocess communication (IPC)
+    * Process (paid)
+    * Network (net)
+    * User ID (uid)
+    * Mount (mnt)
+    * UTS
+
 
 
 
