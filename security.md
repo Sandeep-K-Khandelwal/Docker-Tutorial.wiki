@@ -28,6 +28,12 @@
     * Mount (mnt)
     * UTS
 
+**Control groups**
+  * Control groups (groups) is a Linux kernel feature that limits, accounts for, and isolate the resource usage (CPU, memory, disk I/O, network etc.) of a collection of a process
+  * Limiting CPU for containers - There are various ways by which we can limit the number of CPUs for containers 
+    * `docker container run -dt --name constraint01 --cpus=1.5 busybox sh` - Will assign 1.5 CPU
+    * `docker container run -dt --name constraint02 --cpuset-cpus=0,1 busybox sh` - will assign 1st and second CPU to the container 
+
 
 
 
