@@ -14,6 +14,11 @@
     * We can create SWARM service on UC from the local machine 
     * Login to remote container from the laptop without SSH (using API)
 
+**Integrating UCP with LDAP**
+  * UCP can be integrated with LDAP as well as SAML for authorization and authentication
+
+
+
 
 
  
