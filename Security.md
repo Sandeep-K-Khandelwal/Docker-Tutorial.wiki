@@ -57,5 +57,5 @@
   * Join tokens also changes accordingly
   * By default, each node in SWARM renew its certificates after three month 
   * You can configure this interval by running the `docker swarm update --cert-expiry <TIME Perido>`
-  *In the event that a Cluster CA key or a manager node is compromised, you can rotate the Swarm root CA so that none of the nodes trust certificates signed by old root CA anymore
+  * In the event that a Cluster CA key or a manager node is compromised, you can rotate the Swarm root CA so that none of the nodes trust certificates signed by old root CA anymore
  
