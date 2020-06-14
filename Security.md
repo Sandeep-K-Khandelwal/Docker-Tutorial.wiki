@@ -64,4 +64,5 @@ c
   * Secrets are encrypted during transit and at rest in Docker swarm cluster 
   * A given secret is accessible to only those services which have been granted explicit access to it and only while those service tasks are running 
   * `docker secret create <secret name> <file name having sensitive information>` - Create a secret 
-  * 
+  * `docker service create --name webserver --secret <secret name> <image name>` - Use the secret while creating service
+  * The secret file will be available in `/run/secrets` directory in docker containers in the service 
