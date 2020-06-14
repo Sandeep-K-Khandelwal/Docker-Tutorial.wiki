@@ -43,7 +43,19 @@
    * `--memory` - Hard limit
    * `--memmory-reservation` - Soft limit
 
-
-
-
+**SWARM MTLS** 
+  * The nodes in Swarm cluster use `mutual Transport Layer Security` (`MTLS`) to authenticate, authorize and encrypt the communications with other nodes in SWARM cluster
+  * By default, the Manager node generates a new root Certificate Authority (CA) along with a key pair, which are used to secure communications with other nodes that join the swarm
+  * We can specify our own externally generated root CA, using the `--external-ca` flag of the `docker swarm init` command
+  * Each time a new node joins the Swarm, the manager issues a certificate to the node
+  * The manager node also generates two tokens to use when you join additionals nodes to the Swarm. One worker token and one manager token
+  * Each token includes the digest of the root CA's certificate and a randomly generated secret 
+  * When a node joins the swarm, the joining node uses the digest to validate the root CA certificate from the remote manager 
+  * Run `docker swam ca --rotate` to generate a new CA certificate and key
+  * In the above command, docker generated a cross-signed certificate signed by previously old CA
+  * After every node in the Swarm has a new TLS certificate signed by the new CA, Docker forget about the old CA certificate and key material and tells all the nodes to trust the new CA certificate only 
+  * Join tokens also changes accordingly
+  * By default, each node in SWARM renew its certificates after three month 
+  * You can configure this interval by running the `docker swarm update --cert-expiry <TIME Perido>`
+  *In the event that a Cluster CA key or a manager node is compromised, you can rotate the Swarm root CA so that none of the nodes trust certificates signed by old root CA anymore
  
