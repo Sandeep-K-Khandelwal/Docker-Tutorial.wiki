@@ -66,3 +66,9 @@ c
   * `docker secret create <secret name> <file name having sensitive information>` - Create a secret 
   * `docker service create --name webserver --secret <secret name> <image name>` - Use the secret while creating service
   * The secret file will be available in `/run/secrets` directory in docker containers in the service 
+
+**Docker Content Trust**
+  * When we download an image from Network, integrity becomes a true concern 
+  * Content trust gives you the ability to verify both the integrity and publisher of all the data received from a registry over any channel 
+  * This can be achieved using digital signature
+  * Docker content trust can be enabled by setting the variable `export DOCKER_CONTENT_TRUST=1` at the client-side. With this variable set, only the images have been signed by trusted root CA will be downloaded otherwise will give an error. 
