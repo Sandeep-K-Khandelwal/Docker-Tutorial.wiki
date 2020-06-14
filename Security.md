@@ -43,7 +43,7 @@
    * `--memory` - Hard limit
    * `--memmory-reservation` - Soft limit
 
-**SWARM MTLS** 
+c
   * The nodes in Swarm cluster use `mutual Transport Layer Security` (`MTLS`) to authenticate, authorize and encrypt the communications with other nodes in SWARM cluster
   * By default, the Manager node generates a new root Certificate Authority (CA) along with a key pair, which are used to secure communications with other nodes that join the swarm
   * We can specify our own externally generated root CA, using the `--external-ca` flag of the `docker swarm init` command
@@ -59,3 +59,9 @@
   * You can configure this interval by running the `docker swarm update --cert-expiry <TIME Perido>`
   * In the event that a Cluster CA key or a manager node is compromised, you can rotate the Swarm root CA so that none of the nodes trust certificates signed by old root CA anymore
  
+**Docker Secrets**
+  * Docker secrets are used to manage sensitive data and securely transmit to only those containers that need access to it
+  * Secrets are encrypted during transit and at rest in Docker swarm cluster 
+  * A given secret is accessible to only those services which have been granted explicit access to it and only while those service tasks are running 
+  * `docker secret create <secret name> <file name having sensitive information>` - Create a secret 
+  * 
