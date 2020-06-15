@@ -79,7 +79,14 @@ c
 
 **Linux capabilities to Docker**
   * Thre are several types of capabilities which Linux provides to have granular access at the application level
-  * These capabilities can be add using using `--cap-add` flag and can be removed using `--cap-drop` flag while running the container 
+  * There are few Linux capabilities which are by default assigned and some capabilities not assigned to the container while running it 
+  * These capabilities can be explicitly added using using `--cap-add` flag and can be removed using `--cap-drop` flag while running the container 
 
+**Privileged containers**
+  * By default container doesn't have all Linux capabilities while running it. Also, by default, Docker containers are not allowed to access all devices 
+  * Hence, by default, docker container can not perform various uses cases like running docker container inside a docker container 
+  * Prvilieged container can access all the devices on the host as well as have the configuration in AppArmor or SELinux to allow container nearly all the same access to the host as processes running outside containers on the host 
+  * Limit that we set for privileged containers will not be followed 
+  * Running a container with `--privileged` flag gives all the capabilities to the container 
  
 
