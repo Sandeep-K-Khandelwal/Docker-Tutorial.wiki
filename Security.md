@@ -72,3 +72,14 @@ c
   * Content trust gives you the ability to verify both the integrity and publisher of all the data received from a registry over any channel 
   * This can be achieved using digital signature
   * Docker content trust can be enabled by setting the variable `export DOCKER_CONTENT_TRUST=1` at the client-side. With this variable set, only the images have been signed by trusted root CA will be downloaded otherwise will give an error. 
+
+**Docker groups**
+  * Docker process is run by `root` user and that user has access to various docker commands
+  * A new user will not have access to various docker commands. The user can be added to the docker group and then the user can access various docker commands
+
+**Linux capabilities to Docker**
+  * Thre are several types of capabilities which Linux provides to have granular access at the application level
+  * These capabilities can be add using using `--cap-add` flag and can be removed using `--cap-drop` flag while running the container 
+
+ 
+
