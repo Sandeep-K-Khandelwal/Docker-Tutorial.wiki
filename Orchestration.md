@@ -106,5 +106,13 @@ docker node ls
 docker swarm unlock 
 ```
 
+* **Troubleshooting Swarm Service deployments**
+  * A service may be configured in such a way that no node currently in SWARM can run its task. In this case, the service remains in Pending status 
+  * There are multiple reasons shy service might go into a pending status 
+    * If all nodes are  drained and we create a service, It is pending until a node becomes available 
+    * You can reserve a specific amount of memory for a service. If no node in the swarm has required amount of memory, the service remains in a pending state until a node becomes available which can run its tasks
+    * We have imposed some kind of placement constraints 
+  * We can use `docker inspect <nodeid>` to get more details about the error and can troubleshoot  
+
 
 
