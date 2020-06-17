@@ -62,4 +62,5 @@ Inspecting a Node
 docker node inspect swarm01 
 docker node inspect swarm01 -pretty
 ```
-
+* **Docker Inspect**
+`docker service create --name <service_name> --replicas <number of replicas> --publish <host_port>:<container_port> <image_name>`
