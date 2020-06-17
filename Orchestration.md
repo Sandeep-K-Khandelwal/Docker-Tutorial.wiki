@@ -95,7 +95,9 @@ services:
      * Keys used to encrypt and decrypt Raft logs on Disk
   * If your Swarm is compromised and if data is stored in plain text, an attacker can get all the information 
   * Docker lock allows us to have control over keys
-  * Setting up Autolock 
+  * To Retrieve Key after swam is unlocked - `docker swarm unlock-key`
+  * To rotate the key: `docker swarm unlock-key --rotate`
+  * Setting up Autolock  - 
 ```
 docker swarm update --autolock=true
 
@@ -103,7 +105,6 @@ systemctl restart docker
 docker node ls
 docker swarm unlock 
 ```
-  * To Retrieve Key after swam is unlocked - `docker swarm unlock-key`
-  * To rotate the key: `docker swarm unlock-key --rotate`
+
 
 
