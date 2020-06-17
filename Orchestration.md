@@ -64,3 +64,19 @@ docker node inspect swarm01 -pretty
 ```
 * **Docker Inspect**
 `docker service create --name <service_name> --replicas <number of replicas> --publish <host_port>:<container_port> <image_name>`
+
+* **Docker Compose**
+  * Docker compose is a tool for defining and running multi-container docker applications
+  * With compose, we use a YAML file to define and configure the application services
+  * We can start all services using single command - `docker-compose up`
+  * We can stop all services and remove containers using single command - `docker-compose down`
+```
+version: '3.3'
+ 
+services:
+   ngnix:
+     image: nginx
+ 
+   database:
+     image: wordpress:latest
+```
