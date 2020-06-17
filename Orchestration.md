@@ -82,12 +82,28 @@ services:
      image: wordpress:latest
 ```
 * **Deploying multi-service application in SWARM**
-  * A specific web application might have multiple containers that are required as part of build process
+  * A specific web application might have multiple containers that are required as part of the build process
   * The `docker stack` command can be used to deploy the multi-container application in a swarm 
   * A stack is a group of interrelated services that share dependencies and can orchestrate and scaled together 
   * A stack compose of YAML file like the one we define for Docker compose 
   * Deploy Stack: `docker stack deploy --compose-file docker-compose.yml mydemo`
   * Remove Stack: `docker stack rm mydemo`
 
+* **locking swarm cluster**
+  * Swarm cluster contains lot of sensitive information which includes
+     * TLS key used to encrypt communication among Swarm node
+     * Keys used to encrypt and decrypt Raft logs on Disk
+  * If your Swarm is compromised and if data is stored in plain text, an attacker can get all the information 
+  * Docker lock allows us to have control over keys
+  * Setting up Autolock 
+```
+docker swarm update --autolock=true
+
+systemctl restart docker
+docker node ls
+docker swarm unlock 
+```
+  * To Retrieve Key after swam is unlocked - `docker swarm unlock-key`
+  * To rotate the key: `docker swarm unlock-key --rotate`
 
 
