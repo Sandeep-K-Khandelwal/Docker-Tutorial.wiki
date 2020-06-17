@@ -68,6 +68,7 @@ docker node inspect swarm01 -pretty
 * **Docker Compose**
   * Docker compose is a tool for defining and running multi-container docker applications
   * With compose, we use a YAML file to define and configure the application services
+  * The default file name having definition is `docker-compose.yml`
   * We can start all services using single command - `docker-compose up`
   * We can stop all services and remove containers using single command - `docker-compose down`
 ```
@@ -80,3 +81,13 @@ services:
    database:
      image: wordpress:latest
 ```
+* **Deploying multi-service application in SWARM**
+  * A specific web application might have multiple containers that are required as part of build process
+  * The `docker stack` command can be used to deploy the multi-container application in a swarm 
+  * A stack is a group of interrelated services that share dependencies and can orchestrate and scaled together 
+  * A stack compose of YAML file like the one we define for Docker compose 
+  * Deploy Stack: `docker stack deploy --compose-file docker-compose.yml mydemo`
+  * Remove Stack: `docker stack rm mydemo`
+
+
+
