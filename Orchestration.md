@@ -114,5 +114,19 @@ docker swarm unlock
     * We have imposed some kind of placement constraints 
   * We can use `docker inspect <nodeid>` to get more details about the error and can troubleshoot  
 
+* **Mounting volume with Swarm**
+  * `docker service create --name myservice --mount type=volume,source=myvolume,target=/mypath nginx`
+  * The volume will still be available after deleting the service
+
+* **Control Service Placement**
+  * Swarm services provides few different ways for you to control scale and placement of services on different nodes 
+    * Replicated and Global services 
+    * Resource constraints [Requirement of CPU and Memory]
+    * Placement constraints [ Only run on nodes with label `pci-compliance` = true]
+    * Placement preferences 
+  * Creating Service with Node Label Constraints - `docker service create --name myconstraint --constraint node.labels.region==blr --replicas 3 nginx`
+  * Add a Label to Node: `docker node update --label-add region=mumbai swarm03`
+  * Running Nodes in Mumbai Region - `docker service create --name myconstraint --constraint node.labels.region==mumbai --replicas 3 nginx`
+
 
 
