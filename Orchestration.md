@@ -128,5 +128,12 @@ docker swarm unlock
   * Add a Label to Node: `docker node update --label-add region=mumbai swarm03`
   * Running Nodes in Mumbai Region - `docker service create --name myconstraint --constraint node.labels.region==mumbai --replicas 3 nginx`
 
+* **Overview of overlay networks**
+  * The overlay network driver creates a distributed network among multiple Docker daemon hosts
+  * Overlay allows containers running on a different node in swarm cluster to communicate securely 
+
+* **Custom Overlay Networks**
+  * Create Service with Custom Overlay Network: `docker service create --name myoverlay --network mynetwork --replicas 3 nginx`
+  
 
 
