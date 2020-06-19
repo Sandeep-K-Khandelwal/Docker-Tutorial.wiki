@@ -139,6 +139,15 @@ docker swarm unlock
 
 * **Custom Overlay Networks**
   * Create Service with Custom Overlay Network: `docker service create --name myoverlay --network mynetwork --replicas 3 nginx`
+
+* **Creating Swarm services using templates**
+  * We can use of templates while running `docker service create` command in Swarm
+  * `docker service create --name demoservice --hostname="{{.Node.Hostname}}-{{.Service.Name}}"`
+  * Valid placeholders are - 
+    * .Service.ID, .Service.Name, .Service.Labels, .Node.ID, .Node.Name, .Node.Hostname, .Task.ID, .Task.Name, .Task.Slot 
+  * Supported flags are - 
+    * --hostname, --mount, --env
+  
   
 
 
