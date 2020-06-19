@@ -147,7 +147,13 @@ docker swarm unlock
     * .Service.ID, .Service.Name, .Service.Labels, .Node.ID, .Node.Name, .Node.Hostname, .Task.ID, .Task.Name, .Task.Slot 
   * Supported flags are - 
     * --hostname, --mount, --env
-  
+
+* **High availability of Swarm managers nodes**
+  * Manager nodes are responsible for handling the cluster management tasks
+  * Swarm comes with its own fault tolerance features 
+  * Docker recommends we implement odd number of nodes according to organizations hight availability requirements
+  * Using Raft implementation, the managers maintain a consistent internal state of the entire Swarm all services running on it
+  * An N manager cluster tolerates the loss of at most `(N-1)/2` nodes
   
 
 
