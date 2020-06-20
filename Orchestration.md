@@ -155,5 +155,10 @@ docker swarm unlock
   * Using Raft implementation, the managers maintain a consistent internal state of the entire Swarm all services running on it
   * An N manager cluster tolerates the loss of at most `(N-1)/2` nodes
   
+* **Running Manager-Only nodes in SWARM**
+  * By default manager node in SWAM works as worker node also 
+  * That means when service gets created than tasks might run on manager node also. Howeve, this is not recommended was
+  * We can drain the manager node in SWARM so that tasks don't run on the imager node 
+  * `docker node update --availability drain <node_id>`
 
 
