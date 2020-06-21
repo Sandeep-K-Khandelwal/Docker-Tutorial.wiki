@@ -161,4 +161,13 @@ docker swarm unlock
   * We can drain the manager node in SWARM so that tasks don't run on the imager node 
   * `docker node update --availability drain <node_id>`
 
+* **Forcing new cluster**
+  * `docker swarm init --force-new-cluster --advertise-addr 206.189.139.211:2377`
+
+* **Docker System commands**
+  * `docker system df` - Show docker disk usage
+  * `docker system events` - Get real time events from the server
+  * `docker system info` - Display system-wide information
+  * `docker system prune` - Remove unused data
+
 
