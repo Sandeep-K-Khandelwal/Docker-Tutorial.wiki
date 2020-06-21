@@ -1,0 +1,12 @@
+* **Installation**
+  * Managed Kubernetes Service
+    * Various providers like AWS, GCP, IBM etc. provide managed Kubernetes Cluster
+    * Most of the organization prefer to use this service 
+  * Minikube
+    * Minikube is a tool that makes it easy to run Kubernetes locally 
+    * Minikube runs a single-node Kubernetes cluster inside a VM on the laptop
+  * Install and configure Kubernetes manually (Hard way)
+    * In this approach, user install and configure components of Kubernetes individually manually 
+  * `kubectl --kubeconfig="kubeconfig.yaml" get nodes` - Will return the list of worker nodes in the cluster
+  * `kubectl get nodes` - will also return the list of nodes if we have config file with name `config` in `.kube` the directory in HOME dir 
+
