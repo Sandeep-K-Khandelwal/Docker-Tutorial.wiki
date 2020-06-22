@@ -11,8 +11,8 @@
   * `kubectl get nodes` - will also return the list of nodes if we have config file with name `config` in `.kube` the directory in HOME dir 
 
 * **Commands**
-  * `kubectl run mywebserver --image=nginx" - Will create pod (one ngnix container) in each worker node
-  * `kubectl exec -it podname -- /bin/bash" - Will connect to pod
-  * `kubectl delete pod podname" - Will delete the pod but K8s will create another pod   
-  * `kubectl get pods" - Will list all running pods in the worker nodes  
+  * `kubectl run mywebserver --image=ngin` - Will create pod (one ngnix container) in each worker node
+  * `kubectl exec -it podname -- /bin/bash` - Will connect to pod
+  * `kubectl delete pod podname` - Will delete the pod but K8s will create another pod   
+  * `kubectl get pods` - Will list all running pods in the worker nodes  
   *  A pod in K8s represents group of one or more containers are some shared resources for those containers
