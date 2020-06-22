@@ -16,3 +16,10 @@
   * `kubectl delete pod podname` - Will delete the pod but K8s will create another pod   
   * `kubectl get pods` - Will list all running pods in the worker nodes  
   *  A pod in K8s represents group of one or more containers are some shared resources for those containers
+
+* **Understanding Kubernetes Objects**  
+  * Kubernetes Objects is basically a record of intent that we pass to the Kubernetes cluster. Once we create the object, the Kubernetes system will constantly work to ensure that objects exists 
+  * There are various ways in which Kubernetes Object can  be defined 
+    * using `kubectl` command 
+    * Through configuration file written in YAML file 
+      *  `kubectl apply -f <file_name>`
