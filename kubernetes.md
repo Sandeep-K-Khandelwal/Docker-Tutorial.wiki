@@ -18,8 +18,20 @@
   *  A pod in K8s represents group of one or more containers are some shared resources for those containers
 
 * **Understanding Kubernetes Objects**  
-  * Kubernetes Objects is basically a record of intent that we pass to the Kubernetes cluster. Once we create the object, the Kubernetes system will constantly work to ensure that objects exists 
+  * Kubernetes Objects is basically a record of intent that we pass to the Kubernetes cluster. Once we create the object, the Kubernetes system will constantly work to ensure that objects exist 
   * There are various ways in which Kubernetes Object can  be defined 
     * using `kubectl` command 
     * Through configuration file written in YAML file 
       *  `kubectl apply -f <file_name>`
+
+* **ReplicaSet**  
+  * a ReplicaSet purpose is to maintain a stable set of replica pods running at any given time
+  * `kind=ReplicaSet`
+
+* **Deployments**
+  * ReplicaSet works well in basic functionality like managing pods, scaling pods etc.
+  * Deployments provide replication functionality with the help of ReplicaSets, along with various additional capability like rolling out of changes, rollback changes, if required
+  * Deployment ensures that a certain number of pods are down while they are being updated
+  * BY default, it ensures that at least 25% of the desired number of pods are available (25% max unavailable)
+  * Deployments keep a history of revision which has been made 
+ 
