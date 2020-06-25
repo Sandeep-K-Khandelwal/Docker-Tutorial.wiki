@@ -46,6 +46,12 @@
   * Generating Secret Based on Generic - Literal Value - `kubectl create secret generic firstsecret --from-literal=dbpassword=mypassword123`
   * Generating Secret Based on Generic - File - `kubectl create secret generic secondsecret --from-file=./credentials.txt`
   * To View Secret from CLI - `kubectl get secret firstsecret -o yaml`
+  
+* **Mounting Secret in containers**
+  * Once a secret is created it is necessary to have it available in containers. There are two approach for this -
+     * Mount Volume
+     * Environment Variable
+
 
 
 
