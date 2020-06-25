@@ -52,15 +52,18 @@
      * Mount Volume
      * Environment Variable
 
-* **ConfigMap**
+* **ConfigMap**ype 
   * ConfigMap is used to define the different configuration for different environment images  
 
 * **Kubernetes Service**
   * Kubernetes Service can act as an abstraction which can provide a single IP address and DNS through which pods can be accessed 
-  * This layer of abstraction allows us to perform lot of operations like load balancing, scaling of pods and others 
+  * This layer of abstraction allows us to perform a lot of operations like load balancing, scaling of pods and others 
   * There  are several types of Kubernetes Service available 
     * NodePort
-    * ClusterIP
+    * ClusterIP 
+      * Whenever the service type is ClusterIP, an internal cluster IP address is assigned to the device
+      * Since an internal IP address is assigned, it can only bee reachable from within the cluster 
+      * This is the default service type 
     * Load Balancer
     * Cluster name
 
