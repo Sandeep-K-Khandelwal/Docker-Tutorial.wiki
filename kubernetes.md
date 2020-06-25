@@ -48,9 +48,12 @@
   * To View Secret from CLI - `kubectl get secret firstsecret -o yaml`
   
 * **Mounting Secret in containers**
-  * Once a secret is created it is necessary to have it available in containers. There are two approach for this -
+  * Once a secret is created it is necessary to have it available in containers. There are two approaches for this -
      * Mount Volume
      * Environment Variable
+
+* **ConfigMap**
+  * ConfigMap is used to define different configuration for different environment images  
 
 
 
