@@ -34,4 +34,18 @@
   * Deployment ensures that a certain number of pods are down while they are being updated
   * BY default, it ensures that at least 25% of the desired number of pods are available (25% max unavailable)
   * Deployments keep a history of revision which has been made 
- 
+
+* **Deployment Configuration**
+  * `maxSurge` - Maximum number of pods that can be scheduled above the original number of pods 
+  * `maxUnavailable` - Maximum number of pods that can be unavailable during the update 
+
+* **Kubernetes Secret**
+  * A secret is an object that contains a small amount of sensitive data such as password, a token or a key
+  * This allows customers to store secrets centrally to reduce risk of exposure
+  * Stored in ETCD database
+  * Generating Secret Based on Generic - Literal Value - `kubectl create secret generic firstsecret --from-literal=dbpassword=mypassword123`
+  * Generating Secret Based on Generic - File - `kubectl create secret generic secondsecret --from-file=./credentials.txt`
+  * To View Secret from CLI - `kubectl get secret firstsecret -o yaml`
+
+
+
