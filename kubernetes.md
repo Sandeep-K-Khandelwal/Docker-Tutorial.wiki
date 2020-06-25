@@ -53,8 +53,16 @@
      * Environment Variable
 
 * **ConfigMap**
-  * ConfigMap is used to define different configuration for different environment images  
+  * ConfigMap is used to define the different configuration for different environment images  
 
+* **Kubernetes Service**
+  * Kubernetes Service can act as an abstraction which can provide a single IP address and DNS through which pods can be accessed 
+  * This layer of abstraction allows us to perform lot of operations like load balancing, scaling of pods and others 
+  * There  are several types of Kubernetes Service available 
+    * NodePort
+    * ClusterIP
+    * Load Balancer
+    * Cluster name
 
 
 
