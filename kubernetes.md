@@ -88,4 +88,7 @@
   * As nodes are added to the cluster, pods are added that node automatically 
   * This is useful when we want each node to have one copy of pod like antivirus
 
+* **Taints and Toleration**
+  * When a node is tainted, no new pods will be scheduled to that node
+  * If a node has to be scheduled on a tainted node than it needs a special pass which is called toleration
 
