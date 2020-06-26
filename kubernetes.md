@@ -93,6 +93,7 @@
   * If a node has to be scheduled on a tainted node than it needs a special pass which is called toleration
 
 * **Labels and Selectors**
-  * Labels are key-value pairs that are attached to Kubernetes objects like pods 
-  * Selectors allow us to filter objects based on  labels - `kubectl get pod -l env=dev`
+  * Labels are key-value pairs that are attached to Kubernetes objects like pods - `kubectl label pods <pod_name> env=dev`
+  * Selectors allow us to filter objects based on  labels - `kubectl get pods -l env=dev`
+  * Display pods with abels - `kubectl get pods --show-label`
   
