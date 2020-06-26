@@ -96,4 +96,10 @@
   * Labels are key-value pairs that are attached to Kubernetes objects like pods - `kubectl label pods <pod_name> env=dev`
   * Selectors allow us to filter objects based on  labels - `kubectl get pods -l env=dev`
   * Display pods with abels - `kubectl get pods --show-label`
+
+* **Requests and Limits**
+  * Requests ana limits are two ways in which we control the amount of resource that can be assigned to pod (resource like CPU and memory)
+  * Requests - Guaranteed to get
+  * Limits  - Make  sure that container doesn't take node resource more than the specified limit 
+  * if the pod requires 8 GB of RAM and none of the nodes has that much memory, then the pod will not be scheduled 
   
