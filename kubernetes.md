@@ -77,4 +77,15 @@
     * HTTP
     * TCP
 
+* **Readiness Probe**
+  * It can happen that an application is running but unavailable to serve the traffic/request
+  * For example, the application is running but loading it's large configuration files from an external vendor 
+  * In such cases we don't want to kill the container but we also don't want the container to serve the traffic 
+  * Readiness Probe can help in such a scenario 
+ 
+* **DaemonSet**
+  * A DaemonSet ensures that each node runs an exact copy of a Pod
+  * As nodes are added to the cluster, pods are added that node automatically 
+  * This is useful when we want each node to have one copy of pod like antivirus
+
 
