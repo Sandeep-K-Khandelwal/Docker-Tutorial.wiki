@@ -60,6 +60,9 @@
   * This layer of abstraction allows us to perform a lot of operations like load balancing, scaling of pods and others 
   * There  are several types of Kubernetes Service available 
     * NodePort
+      * It has to be with opening a port on the node 
+      * If ServiceType is NodePort, Kubernetes will allocate a port (default 30000-32767) on every worker node
+      * Each Node will proxy that port into your service
     * ClusterIP 
       * Whenever the service type is ClusterIP, an internal cluster IP address is assigned to the device
       * Since an internal IP address is assigned, it can only bee reachable from within the cluster 
@@ -67,5 +70,11 @@
     * Load Balancer
     * Cluster name
 
+* **Liveness Probe**
+  * Many applications running for long periods of time and eventually transition to broken states, and can't recover except being restarted
+  * Kubernetes provided Liveness probes to detect and remedy such situations. There are 3 types of probes which can be used with Liveness -
+    * command
+    * HTTP
+    * TCP
 
 
