@@ -1,2 +1,2 @@
 * `docker image prune` command allows us to clean up unused images. By default, this command will clean up only dangling images. Dangling images are image without tags and not referenced by any container
-* `docker image prune -a` command will clean up the image not referenced by any container
+* `docker image prune -a` command will clean up the image (tagged and untagged) not referenced by any container
