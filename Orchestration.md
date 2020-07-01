@@ -18,6 +18,8 @@
       * A node is an instance of the Docker engine participating in the Swarm
       * To deploy your application to Swarm, you submit a service definition to a **Manager node**
       * The **Manager node** dispatches units of work called tasks to **Worker nodes**
+      * `docker swarm join-token worker` - Will give the command for worker node to join Swarm
+      * `docker swarm join-token manager` - Will give the command for manager node to join Swarm
       * **Manager node** command - `docker swarm init --advertise-addr <MANAGER-NODE-IP>`
       * **Worker node** command - `docker swarm join --token <MANAGER-TOKEN> <MANAGER-NODE-IP:PORT-NUMBER>`
          * The command for worker node to join Manager node will be provided by Manager itself at the time of initialization
