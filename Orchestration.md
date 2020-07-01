@@ -88,6 +88,9 @@ services:
   * A stack compose of YAML file like the one we define for Docker compose 
   * Deploy Stack: `docker stack deploy --compose-file docker-compose.yml mydemo`
   * Remove Stack: `docker stack rm mydemo`
+  * List Stacks: `docker stack ls`
+  * List tasks in Stack: `docker stack ps`
+  * List services in Stack: `docker stack services`
 
 * **locking swarm cluster**
   * Swarm cluster contains lot of sensitive information which includes
