@@ -174,4 +174,6 @@ docker swarm unlock
   * `docker system info` - Display system-wide information
   * `docker system prune` - Remove unused data
 
+* **Updating image of Swarm service**
+  * `docker swarm update --image <image_name>:<tag_name> <service_name>`
 
