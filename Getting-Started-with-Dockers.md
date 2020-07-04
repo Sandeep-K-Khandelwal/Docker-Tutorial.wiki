@@ -76,3 +76,13 @@ Please note that _**Hyper-V**_ and _**Containers**_ should be enabled on Windows
 `docker container rm -f <container ID/container name>`<br>
 `docker container rm --force <container ID/container name>`
  
+# docker container exec
+* The `docker container exec` command runs a new command inside a running container 
+* The command started using `docker exec` only runs while the container's primary process (PID 1) is still running and the exec command doesn't start if the container is restarted. 
+* Basically when the primary process (PID 1) of a container goes down then the container itself stops and we will be unable to run another command inside the container using `docker container exec` command 
+* `docker container exec <container 12 or 64 character UUID/container name> <command to run inside container>`
+   * The above command will run the specified command inside the container
+   * Please make sure that command we are trying to run inside the container is already available in the container otherwise it will return an error 
+* Examples - 
+   * `docker container exec -it nginx_test bash`
+   * `docker container exec nginx_test netstat -ntlp`
