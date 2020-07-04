@@ -90,3 +90,9 @@ Please note that _**Hyper-V**_ and _**Containers**_ should be enabled on Windows
 # Importance of IT flag
 * `--interactive` or `-i` - It keeps STDIN open of the process even if not attached. It will allow the keyboard input to go to process STDIN
 * `--tty` or `-t` - This allocates a pseudo TTY 
+
+# Default container command
+* Whenever we run a container, a default command executes which typically runs a PID 1
+* This command can be defined while we are defining container image using `CMD` instruction
+* The default container command can be overridden while starting the container
+* When we start a stopped container, it runs the command which was running when the container was running earlier
