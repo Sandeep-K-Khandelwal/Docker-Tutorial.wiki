@@ -49,3 +49,7 @@ HEALTHCHECK --interval 5s CMD ping -c 1 172.17.2.0
    * `-- timeout=DURATION` (default 30s)
    * `-- start-period=DURATION` (default 0s)
    * `-- retries=N` (default 3)
+
+# ENTRYPOINT Instruction
+* The best use of `ENTRYPOINT` is to set the image's main command
+* `ENTRYPOINT` doesn't allow to override the command. Instead, the additional command/arguments specified while running the container will be used as additional arguments for the command specified in `ENTRYPOINT` while running the container
