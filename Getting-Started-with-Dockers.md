@@ -86,3 +86,7 @@ Please note that _**Hyper-V**_ and _**Containers**_ should be enabled on Windows
 * Examples - 
    * `docker container exec -it nginx_test bash`
    * `docker container exec nginx_test netstat -ntlp`
+
+# Importance of IT flag
+* `--interactive` or `-i` - It keeps STDIN open of the process even if not attached. It will allow the keyboard input to go to process STDIN
+* `--tty` or `-t` - This allocates a pseudo TTY 
