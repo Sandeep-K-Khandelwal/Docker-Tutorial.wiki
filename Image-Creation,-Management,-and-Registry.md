@@ -53,3 +53,24 @@ HEALTHCHECK --interval 5s CMD ping -c 1 172.17.2.0
 # ENTRYPOINT Instruction
 * The best use of `ENTRYPOINT` is to set the image's main command
 * `ENTRYPOINT` doesn't allow to override the command. Instead, the additional command/arguments specified while running the container will be used as additional arguments for the command specified in `ENTRYPOINT` while running the container
+
+# WORKDIR Instruction
+* The `WORKDIR` instruction sets the working directory for any `RUN`, `CMD`, `ENTRYPOINT`, `COPY` and `ADD` instructions that follow it in the docker file.
+```
+FROM busybox
+RUN mkdir -p /root/demo
+WORKDIR /root/demo
+RUN touch file01.txt
+CMD ["/bin/sh"]
+```
+The working directory in the above example will be `/root/demo`
+* The `WORKDIR` instruction can be used multiple time in docker file
+```FROM busybox
+RUN mkdir -p /root/demo/context1/context2
+WORKDIR /root/demo
+WORKDIR context1
+WORKDIR context2
+RUN touch file01.txt
+CMD ["/bin/sh"]
+```
+The working directory in the above example will be `/root/demo/context1/context2`
