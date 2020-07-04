@@ -1,7 +1,5 @@
 * [Getting Started with Dockers](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Getting-Started-with-Dockers)
 * [Image Creation, Management and, Registry](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Image-Creation,-Management,-and-Registry)
-  * [Tagging Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Tagging-Docker-Images)
-  * [Docker Commit](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Docker-Commit)
   * [Layers of Docker image](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Layers-of-Docker-image)
   * [Managing images with CLI](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Managing-images-with-CLI)
   * [Inspecting Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Inspecting-Docker-Images)
