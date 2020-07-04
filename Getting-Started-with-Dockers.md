@@ -95,4 +95,4 @@ Please note that _**Hyper-V**_ and _**Containers**_ should be enabled on Windows
 * Whenever we run a container, a default command executes which typically runs a PID 1
 * This command can be defined while we are defining container image using `CMD` instruction
 * The default container command can be overridden while starting the container
-* When we start a stopped container, it runs the command which was running when the container was running earlier
+* When we start a stopped container, it runs the command which was running when the container was running earlier (will run the default one or the one which was explicitly mentioned at the time of starting the container first time)
