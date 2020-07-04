@@ -1,2 +1,0 @@
-* The best use of `ENTRYPOINT` is to set the image's main command
-* `ENTRYPOINT` doesn't allow to override the command. Instead, the additional command/arguments specified while running the container will be used as additional arguments for the command specified in `ENTRYPOINT` while running the container
