@@ -1,5 +1,4 @@
 * [Getting Started with Dockers](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Getting-Started-with-Dockers)
-  * [Automatically Delete Container on Exit](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Automatically-Delete-Container-on-Exit)
 * [Image Creation, Management and, Registry](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Image-Creation,-Management,-and-Registry)
   * [Overview of Dockerfile](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-Dockerfile)
   * [Overview of `COPY` and `ADD`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-COPY-and-ADD)
