@@ -111,7 +111,7 @@ If we have to delete the image using Image ID then the following command has to 
 # Docker commit
 * Whenever we make a change inside the container, it can be useful to commit container's file changes or settings into a new image
 * By default, the container being committed and it's processes will be paused while the image is committed  
-* **Command**
+* **Command** <br>
 `docker container commit <Container ID/Container Name> <Repo Name:Tag Name>`
 * There are certain options of the container that can be changed while committing the image 
 * The `--change` option will apply Dockerfile instructions to the image that is created
