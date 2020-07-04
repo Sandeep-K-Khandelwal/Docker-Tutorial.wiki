@@ -37,9 +37,24 @@ Please note that _**Hyper-V**_ and _**Containers**_ should be enabled on Windows
    * Container name
 
 # Port Binding 
-* When we create a container on the host machine, Docker container is assigned a Private IP which can not be accessed from internet
-* By default Docker containers can make connection to outside world, but the outside world cannot connect to containers since it has Private IP
-* If we want containers to accept incoming connection from the world, we will have to bind container port to a host port
-* `-p` or `--publish` option is used to bind the Docker container with host port
+* When we create a container on the host machine, Docker container is assigned a Private IP which can not be accessed from the internet
+* By default Docker containers can make the connection to the outside world, but the outside world cannot connect to containers since it has Private IP
+* If we want containers to accept an incoming connection from the world, we will have to bind container port to a host port
+* `-p` or `--publish` option is used to bind the Docker container with the host port
 * In the given example, host port 8080 is bind with container port 80. Any incoming connection on port 8080 on host machine will be directed to port 80 in container <br /> 
 `docker container run -d -p 8080:80 nginx`
+
+# Attach and Detached mode
+* **Attach mode**
+   * This is also called foreground mode. This is a default mode when we start a container
+   * We will not get access back to the terminal 
+   * All the container logs will directly come to the terminal
+   * If we press Control-C, we get the terminal back and container stops
+   * Example `docker container run -p 8080:80 nginx`
+
+* **Detached mode**
+   * This is also called background mode. This mode can be achieved by using `-d` or `--detach` option at the time of starting a container
+   * We will get the UUID number and will get access back to the terminal 
+   * We can use this option when we want a container to run but do not want to view and follow all of its output
+   * Example `docker container run -d -p 8080:80 nginx` or `docker container run --detach -p 8080:80 nginx`
+ 
