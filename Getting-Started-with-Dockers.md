@@ -96,3 +96,13 @@ Please note that _**Hyper-V**_ and _**Containers**_ should be enabled on Windows
 * This command can be defined while we are defining container image using `CMD` instruction
 * The default container command can be overridden while starting the container
 * When we start a stopped container, it runs the command which was running when the container was running earlier (will run the default one or the one which was explicitly mentioned at the time of starting the container first time)
+
+# Restart policies in Docker
+* By default, Docker containers will not restart when they exit or when Docker daemon is restarted
+* Docker provides restart policies to control whether your containers start automatically when they exit, or when Docker restarts
+* We can specify restart policy by using `--restart flag` with Docker run command. The flag can have one of the following values
+   * `no` - Do not automatically restart the container (the default)
+   * `on-failure` - Restart the container if it exists due to an error, which manifests as a non-zero exit code
+   * `always` - Always restart the container if it stops. If it is manually stopped, it is restarted only when Docker daemon restarts or the container itself is manually restarted 
+   * `unless-stopped` - Similar to always, except that when the container is stopped manually, it is not restarted after Docker daemon restarts.
+ 
