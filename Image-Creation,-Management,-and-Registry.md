@@ -24,7 +24,7 @@ VOLUME
 USER
 Many more
 ```
-# Overview of COPY and ADD
+# COPY and ADD Instruction
 * `COPY` and `ADD` are both Dockerfile instructions that serve similar purposes
 * They both let you copy files from the specific location into a Docker image 
 * `COPY` takes in an Src and Destination. It lets you copy local file or directory from your host machine to docker image
@@ -32,3 +32,20 @@ Many more
    * First, you can use a URL instead of a local file/directory on the local machine as Src
    * Secondly, you can extract a tar file from a source directory into destination 
 * Using `ADD` to fetch the package from remote URL is strongly discouraged; you should use `WGET` or `CURL` instead to have fewer layers in the image
+
+# Expose Instruction
+* The `EXPOSE` instruction informs Docker that the container listens on the specified network ports at runtime
+* The `EXPOSE` instruction does not actually publish the port. 
+* It functions as a type of documentation between the person who builds the image and the person who runs the container, about which ports are intended to be published.
+
+# HEALTHCHECK Instruction
+* `HEALTHCHECK` instruction allows us to tell Docker platform on how to test that our application is healthy
+* When Docker starts a container, it monitors the process that the container runs. If the process ends, container exits. This is just a basic check and doesn't necessarily tell the detail about the application
+* `HEALTHCHECK` command - `HEALTHCHECK [OPTIONS] CMD command`
+```
+HEALTHCHECK --interval 5s CMD ping -c 1 172.17.2.0
+```
+   * `-- interval=DURATION` (default 30s)
+   * `-- timeout=DURATION` (default 30s)
+   * `-- start-period=DURATION` (default 0s)
+   * `-- retries=N` (default 3)
