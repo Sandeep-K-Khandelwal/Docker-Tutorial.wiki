@@ -74,3 +74,18 @@ RUN touch file01.txt
 CMD ["/bin/sh"]
 ```
 The working directory in the above example will be `/root/demo/context1/context2`
+
+# ENV Instruction
+* The `ENV` instruction sets the environment variable key <key> to the value <value>
+```
+FROM busybox
+ENV NGINX 1.2
+RUN touch web-$NGINX.txt
+CMD ["/bin/sh"]
+```
+* You can use the `-e`, `--env` and `--env-flag` flags to set simple environment variables in the container you are running, or overwrite the variables defined in the Dockerfile of the image you are running <br>
+`docker run -dt --name env02 --env USER=ADMINUSER busybox sh`
+```
+docker exec -it env02 sh
+echo $USER 
+```  
