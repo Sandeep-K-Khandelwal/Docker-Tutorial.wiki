@@ -119,3 +119,6 @@ Please note that _**Hyper-V**_ and _**Containers**_ should be enabled on Windows
    * Local Volumes
    * Build Cache
 
+# Automatically Delete Container on Exit
+* `--rm` option while starting a container using `run` command will remove the container once container exit
+
