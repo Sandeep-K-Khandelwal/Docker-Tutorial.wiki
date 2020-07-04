@@ -1,5 +1,4 @@
 * [Getting Started with Dockers](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Getting-Started-with-Dockers)
-  * [Default container command](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Default-container-command)
   * [Restart policies in Docker](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Restart-policies-in-Docker)
   * [Disk Usage Metrics for Docker Components](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Disk-Usage-Metrics-for-Docker-Components)
   * [Automatically Delete Container on Exit](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Automatically-Delete-Container-on-Exit)
