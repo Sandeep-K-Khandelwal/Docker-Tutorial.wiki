@@ -107,3 +107,22 @@ Docker images can be tagged at the time of image build or later
 `Error response from daemon: conflict: unable to delete d251cf6e9647 (must be forced) - image is referenced in multiple repositories` <br>
 If we have to delete the image using Image ID then the following command has to be used and it will delete the image and will untag all tags
 `docker image rm -f <Image ID>`
+
+# Docker commit
+* Whenever we make a change inside the container, it can be useful to commit container's file changes or settings into a new image
+* By default, the container being committed and it's processes will be paused while the image is committed  
+* **Command**
+`docker container commit <Container ID/Container Name> <Repo Name:Tag Name>`
+* There are certain options of the container that can be changed while committing the image 
+* The `--change` option will apply Dockerfile instructions to the image that is created
+* Supported Dockerfile instructions 
+  * CMD
+  * ENTRYPOINT
+  * ENV
+  * EXPOSE
+  * LABEL
+  * ONBUILD
+  * USER
+  * VOLUME
+  * WORKDIR
+
