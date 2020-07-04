@@ -1,6 +1,5 @@
 * [Getting Started with Dockers](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Getting-Started-with-Dockers)
 * [Image Creation, Management and, Registry](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Image-Creation,-Management,-and-Registry)
-  * [Overview of `EXPOSE`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Expose-Instruction)
   * [Overview of `HEALTHCHECK`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-HEALTHCHECK)
   * [Overview of `ENTRYPOINT`](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-ENTRYPOINT)
   * [Tagging Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Tagging-Docker-Images)
