@@ -192,6 +192,11 @@ If we have to delete the image using Image ID then the following command has to 
 `docker save myapp > myapp.tar` <br>
 `docker load < myapp.tar`
 
+# Build Cache
+* Docker creates images from layers
+* Each command in a Dockerfile creates a new layer
+* Docker user layer cache to optimize the process of building docker images and make is faster
+
 
 
 
