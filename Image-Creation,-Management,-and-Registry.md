@@ -139,3 +139,14 @@ If we have to delete the image using Image ID then the following command has to 
 * Image history command can be used to see the layers (instructions) the image has been built upon <br>
 `docker image history <Image ID/Repo Name:Tag name>`
 
+# Inspecting Docker Images
+* A Docker image contains a lot of information, some of these include
+  * Creation Date
+  * Command
+  * Environment Variables 
+  * Architecture
+  * OS
+  * Size
+* `docker image inspect <Image ID>` command allows us to see all the information associated with a docker image 
+* `docker image inspect <Image ID> --format` or `docker image inspect <Image ID> -f` command can be used to format the output
+
