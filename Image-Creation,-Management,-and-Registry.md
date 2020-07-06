@@ -150,3 +150,7 @@ If we have to delete the image using Image ID then the following command has to 
 * `docker image inspect <Image ID>` command allows us to see all the information associated with a docker image 
 * `docker image inspect <Image ID> --format` or `docker image inspect <Image ID> -f` command can be used to format the output
 
+# Pruning Docker Images
+* `docker image prune` command allows us to clean up unused images. By default, this command will clean up only dangling images. Dangling images are image without tags and not referenced by any container
+* `docker image prune -a`/`docker image prune --all` command will clean up the image (tagged and untagged) not referenced by any container
+
