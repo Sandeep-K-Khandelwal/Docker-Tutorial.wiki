@@ -179,10 +179,14 @@ If we have to delete the image using Image ID then the following command has to 
 * Pull images - 
    * `docker pull <registryURL>/<imageName:tagName>`
    * if no registryURL is specified then it will pull from default Docker Hub
-* Search images - 
-   * `docker search <imageName>` - Used to search Docker images
-   * `docker search <imageName> --limit <limitNumber>` - Limit the search
-   * `docker search <imageName> --filter <filterCriteria>` - Filter the search
+
+# Apply Filters for Docker Images
+* `docker search <image name>` command can be used to search Docker images from registry.
+* `docker search <image name> --limit` command can be used to limit the number of images in the output. The default is 25
+* `docker search <image name> --filter` or `docker search <image name> -f` can be used to filter the images based on - 
+  * IS-OFFICIAL
+  * STARS
+  * IS-AUTOMATED
 
 
 
