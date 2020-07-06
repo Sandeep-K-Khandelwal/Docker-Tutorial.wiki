@@ -154,3 +154,11 @@ If we have to delete the image using Image ID then the following command has to 
 * `docker image prune` command allows us to clean up unused images. By default, this command will clean up only dangling images. Dangling images are image without tags and not referenced by any container
 * `docker image prune -a`/`docker image prune --all` command will clean up the image (tagged and untagged) not referenced by any container
 
+# Flattening Docker Images
+* In a generic scenario, the more the layers an image has, the more the size of the image 
+* Some of the image sizes goes from 5GB to 10GB
+* Flattening an image to a single layer can help to reduce the overall size of the image
+* Flattening an image can be achieved by exporting a container in tar and importing that into an image <br>
+`docker container export <container ID/container name> -o <file_name>.tar` <br>
+`docker image import <file_name>.tar <image_name>:<tag_name>`
+
