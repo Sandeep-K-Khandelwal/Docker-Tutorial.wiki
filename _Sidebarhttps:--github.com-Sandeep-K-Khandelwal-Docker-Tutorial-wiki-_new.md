@@ -1,6 +1,5 @@
 * [Getting Started with Dockers](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Getting-Started-with-Dockers)
 * [Image Creation, Management and, Registry](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Image-Creation,-Management,-and-Registry)
-  * [Pruning Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Pruning-Docker-Images)
   * [Flattening Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Flattening-Docker-Images)
   * [Overview of Docker Registries](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Overview-of-Docker-Registries)
   * [Apply Filters for Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Apply-Filters-for-Docker-Images)
