@@ -188,6 +188,10 @@ If we have to delete the image using Image ID then the following command has to 
   * STARS
   * IS-AUTOMATED
 
+# Moving images across hosts
+`docker save myapp > myapp.tar` <br>
+`docker load < myapp.tar`
+
 
 
 
