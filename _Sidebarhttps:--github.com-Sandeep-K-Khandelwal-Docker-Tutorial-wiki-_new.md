@@ -1,6 +1,5 @@
 * [Getting Started with Dockers](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Getting-Started-with-Dockers)
 * [Image Creation, Management and, Registry](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Image-Creation,-Management,-and-Registry)
-  * [Apply Filters for Docker Images](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Apply-Filters-for-Docker-Images)
 * [Docker Networking](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Docker-Networking)
 * [Orchestration](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Orchestration)
 * [Installation and Configuration of Docker Enterprise Edition](https://github.com/Sandeep-K-Khandelwal/Docker-Tutorial/wiki/Installation-and-Configuration-of-Docker-Enterprise-Edition)
