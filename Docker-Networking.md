@@ -11,11 +11,11 @@
   * When a container is created and no network is specified then it automatically get created in bridge network
   * bridge is the default network driver for Docker
   * If you do not specify a driver, this is the type of network you are creating
-    * `docker network create net01` This get created using bridge driver as no driver is specified
-    * `docker network create --driver overlay none` This get created using overlay driver as overlay driver is specified explicitly
+    * `docker network create net01` This gets created using bridge driver as no driver is specified
+    * `docker network create --driver overlay net02` This gets created using overlay driver as overlay driver is specified explicitly
   * When you start Docker, a default bridge network (with bridge) automatically get created, a newly created container connect to it unless otherwise is specified
     * `docker container --run ubuntu01 ubuntu` - This get created in default bridge network as no network is specified
-    * `docker container --run ubuntu02 --network bridge01  ubuntu` - This get created in bridge network bridge01
+    * `docker container --run ubuntu02 --network bridge01 ubuntu` - This get created in bridge network bridge01
   * We can also create User defined Bridge network which are superior to the default bridge network. There are lot of difference in default and user defined network
   * **User defined bridge network**
     * User defined bridge network provide better isolation and interoperability between containerized applications
