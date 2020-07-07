@@ -16,17 +16,17 @@
   * When you start Docker, a default bridge network (with bridge) automatically get created, a newly created container connect to it unless otherwise is specified
     * `docker container --run ubuntu01 ubuntu` - This get created in default bridge network as no network is specified
     * `docker container --run ubuntu02 --network bridge01 ubuntu` - This get created in bridge network bridge01
-  * We can also create User defined Bridge network which are superior to the default bridge network. There are lot of difference in default and user defined network
-  * **User defined bridge network**
-    * User defined bridge network provide better isolation and interoperability between containerized applications
-    * User defined bridge network provide automatic DNS resolution between containers. We can ping one container from another another container by container name in the same user defined network
-    * Containers can be attached and detached from user defined bridge network on fly 
-    * Each user defined network creates a configurable bridge 
+  * We can also create a User-defined Bridge network which are superior to the default bridge network. There are lot of difference in default and user-defined network
+  * **User-defined bridge network**
+    * User-defined bridge network provides better isolation and interoperability between containerized applications
+    * User-defined bridge network provides automatic DNS resolution between containers. We can ping one container from another another container by container name in the same user-defined network
+    * Containers can be attached and detached from user-defined bridge network on the fly 
+    * Each user-defined bridge network creates a configurable bridge 
     * Linked containers on the default bridge share environment variables
 
 * Host network
   * This driver removes the network isolation between Docker host and the Docker containers to use the host's networking directly 
-  * If we run a container which bind to port 80 and you use host networking, the container's application will be available on port 80 on host's IP. There is no need to explicitly publish the port while running the container.
+  * If we run a container which bind to port 80 and you use host networking, the container's application will be available on port 80 on host's IP. There is no need to explicitly publie sh the port while running the container.
 
 * None network
   * If you want to completely disable the networking stack on a container, you can use the none network 
