@@ -26,7 +26,7 @@
 
 * Host network
   * This driver removes the network isolation between Docker host and the Docker containers to use the host's networking directly 
-  * If we run a container which bind to port 80 and you use host networking, the container's application will be available on port 80 on host's IP. There is no need to explicitly publie sh the port while running the container.
+  * If we run a container which bind to port 80 and you use host networking, the container's application will be available on port 80 on host's IP. There is no need to explicitly publish the port while running the container.
 
 * None network
   * If you want to completely disable the networking stack on a container, you can use the none network 
