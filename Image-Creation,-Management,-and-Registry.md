@@ -37,6 +37,7 @@ Many more
 * The `EXPOSE` instruction informs Docker that the container listens on the specified network ports at runtime
 * The `EXPOSE` instruction does not actually publish the port. 
 * It functions as a type of documentation between the person who builds the image and the person who runs the container, about which ports are intended to be published.
+* You can still bind the host port to the container port even if the port is not exposed and you know the port number of the service running inside the container
 
 # HEALTHCHECK Instruction
 * `HEALTHCHECK` instruction allows us to tell Docker platform on how to test that our application is healthy
