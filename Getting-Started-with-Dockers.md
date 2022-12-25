@@ -18,7 +18,7 @@ Docker community edition is available for almost all platforms including
 * Mac
 * Linux
 
-Please note that _**Hyper-V**_ and _**Containers**_ should be enabled on Windows platform for Docker engine to work
+Please note that on Windows WSL-2 based engine or Hyper-V backend can be configured
 
 # Images and Containers
 * **Docker Image** - Docker image is a file which contains all necessary dependency and configurations which are required to run an application
