@@ -84,6 +84,7 @@ ENV NGINX 1.2
 RUN touch web-$NGINX.txt
 CMD ["/bin/sh"]
 ```
+* If we connect to the above container and type `env` then we will get `NGINX` variable with a value `1.2`
 * You can use the `-e`, `--env` and `--env-flag` flags to set simple environment variables in the container you are running, or overwrite the variables defined in the Dockerfile of the image you are running <br>
 `docker run -dt --name env02 --env USER=ADMINUSER busybox sh`
 ```
