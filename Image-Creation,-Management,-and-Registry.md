@@ -116,8 +116,8 @@ If we have to delete the image using Image ID then the following command has to 
 * **Command** <br>
 `docker container commit <Container ID/Container Name> <Repo Name:Tag Name>`
 * There are certain options of the container that can be changed while committing the image 
-* The `--change` option will apply Dockerfile instructions to the image that is created
-* Supported Dockerfile instructions 
+* The `--change` option will apply Dockerfile instructions to the image that is created. Example `docker container commit --change='CMD ["ash"]' <container ID/name>`
+* Supported Dockerfile instructions
   * CMD
   * ENTRYPOINT
   * ENV
