@@ -136,6 +136,7 @@ If we have to delete the image using Image ID then the following command has to 
 **Containers and layers**
 * The major difference between a container and an image is the top writable layer
 * All writes to the container that adds new or modifies existing data are stored in this writable layer 
+* All the layers in an image are read-only layers. All containers created from the image share the same read-only layer but have their own writable layer
 
 **Image history** 
 * Image history command can be used to see the layers (instructions) the image has been built upon <br>
