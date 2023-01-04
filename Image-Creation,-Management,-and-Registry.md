@@ -194,7 +194,7 @@ If we have to delete the image using Image ID then the following command has to 
 
 # Moving images across hosts
 `docker save myapp > myapp.tar` <br>
-`docker load < myapp.tar`
+`docker load < myapp.tar` - This command will import the image with the same name and tag that was at the time it was exported to tar file
 
 # Build Cache
 * Docker creates images from layers
