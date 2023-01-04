@@ -182,10 +182,10 @@ If we have to delete the image using Image ID then the following command has to 
       * registryURL - aws_account_id.dkr.ecr.region.amazonaws.com in case of AWS ECR
 * Pull images - 
    * `docker pull <registryURL>/<imageName:tagName>`
-   * if no registryURL is specified then it will pull from default Docker Hub
+   * if no registryURL is specified then it will pull from the default Docker Hub global (not from your account)
 
 # Apply Filters for Docker Images
-* `docker search <image name>` command can be used to search Docker images from registry.
+* `docker search <image name>` command can be used to search Docker images from the registry.
 * `docker search <image name> --limit` command can be used to limit the number of images in the output. The default is 25
 * `docker search <image name> --filter` or `docker search <image name> -f` can be used to filter the images based on - 
   * IS-OFFICIAL
