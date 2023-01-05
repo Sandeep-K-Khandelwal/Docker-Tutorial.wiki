@@ -13,22 +13,22 @@
      * Elastic Container Service (AWS ECS)
      * There are various container orchestration platforms available like EKS
 * **Docker Swarm**
-   * Docker Swarm is a container orchestration tool which is natively supported by Docker
+   * Docker Swarm is a container orchestration tool that is natively supported by Docker
    * Initializing Docker Swarm
       * A node is an instance of the Docker engine participating in the Swarm
-      * To deploy your application to Swarm, you submit a service definition to a **Manager node**
+      * To deploy your application to Swarm, you submit a service definition to a **Manager node** only
       * The **Manager node** dispatches units of work called tasks to **Worker nodes**
-      * `docker swarm join-token worker` - Will give the command for worker node to join Swarm
-      * `docker swarm join-token manager` - Will give the command for manager node to join Swarm
-      * **Manager node** command - `docker swarm init --advertise-addr <MANAGER-NODE-IP>`
+      * `docker swarm join-token worker` - Running this command on the manager node will give the command for the worker node to join Swarm
+      * `docker swarm join-token manager` - Running this command on the manager node will give the command for the other manager node to join Swarm
+      * **Manager node** command to initialize the Swarm- `docker swarm init --advertise-addr <MANAGER-NODE-IP>`
       * **Worker node** command - `docker swarm join --token <MANAGER-TOKEN> <MANAGER-NODE-IP:PORT-NUMBER>`
-         * The command for worker node to join Manager node will be provided by Manager itself at the time of initialization
+         * The command for the worker node to join the Manager node will be provided by Manager itself at the time of initialization
       * **Service** 
         * A service is a definition of tasks to be executed on Manager or Worker nodes
-        * A service is created on Manager node using `docker service create --name <service_name> --replicas <num_of_replicas> <image name>`
-        * `docker service ls` will give the list os services running in Swarm
+        * A service is created on the Manager node using `docker service create --name <service_name> --replicas <num_of_replicas> <image name>`
+        * `docker service ls` will give the list of services running in Swarm
         * `docker service ps <service name>` will provide the status of the service, the node on which the containers/tasks are running
-        * `docker service rm <service name>` will remove service. All the container will be stopped once the service is removed
+        * `docker service rm <service name>` will remove service. All the containers will be stopped once the service is removed
         * Docker scale 
           * `docker service scale <service name>=<number of new tasks>` can be used to scale up or down the number of tasks associated with a service. We can define multiple services to be scaled up or down in `scale` command - `docker service scale <service name 1>=<number of new tasks> <service name 2>=<number of new tasks> `
           * `docker service update --replicas <number of replicas> <service name>` can be used to scale up or down the number of tasks associated with only one service. We can specify only one service to be scaled up or down in `update` command
