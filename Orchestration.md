@@ -41,7 +41,7 @@
            * `docker service create --name <service_name> --mode global <image name>`
       * **Drain a node from Swarm Cluster**
          * `docker node ls` - List all nodes in a Swarm cluster
-         * If a node require a patching, it can be drained so orchestrator can move all the running containers from this node to other available node in the cluster
+         * If a node requires patching, it can be drained so the orchestrator can remove all the running containers from this node and spin new containers in another available node in the cluster
          * Once a node is drained, if we scale up the service by adding more replicas, the new tasks will not be assigned to drained node and will be assigned to only running and available nodes
          * `docker node update --availability drain <node name>` - Used to drain a node from cluster
          * `docker node update --availability active <node name>` - Used to make a node active in cluster
