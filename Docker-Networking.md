@@ -5,6 +5,7 @@
   * overlay
   * macvlan
   * none
+* From the above list  Docker Community Support only Bridge, Host, and None. Enterprise edition support all drivers.
 * `docker network inspect <network name>` - This provide the information like network driver used in the network, container and their IP address etc.
 * Bridge network
   * A bridge network uses a software bridge which allows containers connected to the same bridge network to communicate, while providing isolation from containers which are not connected to that bridge network 
