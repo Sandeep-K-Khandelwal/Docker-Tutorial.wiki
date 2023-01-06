@@ -116,16 +116,16 @@ docker swarm unlock <you need to provide the key>
   * A service may be configured in such a way that no node currently in SWARM can run its task. In this case, the service remains in Pending status 
   * There are multiple reasons shy service might go into a pending status 
     * If all nodes are  drained and we create a service, It is pending until a node becomes available 
-    * You can reserve a specific amount of memory for a service. If no node in the swarm has required amount of memory, the service remains in a pending state until a node becomes available which can run its tasks
+    * You can reserve a specific amount of memory for a service. If no node in the swarm has the required amount of memory, the service remains in a pending state until a node becomes available which can run its tasks
     * We have imposed some kind of placement constraints 
-  * We can use `docker inspect <nodeid>` to get more details about the error and can troubleshoot  
+  * We can use `docker inspect <container_id>` to get more details about the error and can troubleshoot  
 
 * **Mounting volume with Swarm**
   * `docker service create --name myservice --mount type=volume,source=myvolume,target=/mypath nginx`
   * The volume will still be available after deleting the service
 
 * **Control Service Placement**
-  * Swarm services provides few different ways for you to control scale and placement of services on different nodes 
+  * Swarm services provide a few different ways for you to control the scale and placement of services on different nodes 
     * Replicated and Global services 
     * Resource constraints [Requirement of CPU and Memory]
     * Placement constraints [ Only run on nodes with label `pci-compliance` = true]
