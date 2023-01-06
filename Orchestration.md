@@ -64,10 +64,8 @@ Inspecting a Node
 docker node inspect swarm01 
 docker node inspect swarm01 -pretty
 ```
-
 * **Publish Port**
 `docker service create --name <service_name> --replicas <number of replicas> --publish published=<host_port>,target=<container_port> <image_name>`
-
 * **Docker Compose**
   * Docker compose is a tool for defining and running multi-container docker applications
   * With compose, we use a YAML file to define and configure the application services
