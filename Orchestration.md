@@ -136,12 +136,13 @@ docker swarm unlock <you need to provide the key>
 
 * **Overview of overlay networks**
   * The overlay network driver creates a distributed network among multiple Docker daemon hosts
-  * Overlay allows containers running on a different node in swarm cluster to communicate securely
-  * It is recommended to secure the communication in overlay network as containers are running in different nodes  
+  * Overlay allows containers running on a different node in the swarm cluster to communicate with each other
+  * It is recommended to secure the communication in the overlay network as containers are running in different nodes  
+  * overlay networks are used for SWARM mode and have a scope of SWARM
   * To enable encryption, when we create an overlay network pass `--opt encrypted` flag - `docker network create --opt encrypted --driver overlay my-overlay-secure-network`
   * When we create overlay encryption, Docker creates IPSEC tunnel between all nodes where tasks are scheduled for services attached to the overlay network 
   * These tunnels also use the AES algorithm in GCM mode and manager nodes automatically rotate the key every 12 hours 
-  * Overlay network encryption is not supported on Windows. If a WIindows node attempts to connect to any encrypted overlay network, no error is detected but the node will not be able to communicate 
+  * Overlay network encryption is not supported on Windows. If a Windows node attempts to connect to any encrypted overlay network, no error is detected but the node will not be able to communicate 
 
 * **Custom Overlay Networks**
   * Create Service with Custom Overlay Network: `docker service create --name myoverlay --network mynetwork --replicas 3 nginx`
