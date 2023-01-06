@@ -65,10 +65,13 @@ docker node inspect swarm01 -pretty
 ```
 * **Publish Port**
 `docker service create --name <service_name> --replicas <number of replicas> --publish published=<host_port>,target=<container_port> <image_name>`
+
 * **Docker Compose**
   * Docker compose is a tool for defining and running multi-container docker applications
+  * It is by default installed along with  Docker on Windows and Mac but we need to install it separately on Linux
   * With compose, we use a YAML file to define and configure the application services
   * The default file name having definition is `docker-compose.yml`
+  * `docker-compose` deploy all the containers defined in the YML to the same host from where the command was run
   * We can start all services using single command - `docker-compose up`
   * We can stop all services and remove containers using single command - `docker-compose down`
 ```
@@ -83,22 +86,22 @@ services:
 ```
 * **Deploying multi-service application in SWARM**
   * A specific web application might have multiple containers that are required as part of the build process
-  * The `docker stack` command can be used to deploy the multi-container application in a swarm 
+  * The `docker stack` command can be used to deploy the multi-container application in a swarm cluster
   * A stack is a group of interrelated services that share dependencies and can orchestrate and scaled together 
-  * A stack compose of YAML file like the one we define for Docker compose 
+  * A stack compose of YAML files like the one we define for Docker compose 
   * Deploy Stack: `docker stack deploy --compose-file docker-compose.yml mydemo`
-  * Remove Stack: `docker stack rm mydemo`
+  * Remove Stack: `docker stack rm <stack_name>`
   * List Stacks: `docker stack ls`
-  * List tasks in Stack: `docker stack ps`
+  * List tasks in Stack: `docker stack ps <stack_name>`
   * List services in Stack: `docker stack services`
 
 * **locking swarm cluster**
-  * Swarm cluster contains lot of sensitive information which includes
+  * Swarm cluster contains a lot of sensitive information which includes
      * TLS key used to encrypt communication among Swarm node
      * Keys used to encrypt and decrypt Raft logs on Disk
   * If your Swarm is compromised and if data is stored in plain text, an attacker can get all the information 
   * Docker lock allows us to have control over keys
-  * To Retrieve Key after swam is unlocked - `docker swarm unlock-key`
+  * To Retrieve the Key after swam is unlocked - `docker swarm unlock-key`
   * To rotate the key: `docker swarm unlock-key --rotate`
   * Setting up Autolock  - 
 ```
@@ -106,7 +109,7 @@ docker swarm update --autolock=true
 
 systemctl restart docker
 docker node ls
-docker swarm unlock 
+docker swarm unlock <you need to provide the key>
 ```
 
 * **Troubleshooting Swarm Service deployments**
