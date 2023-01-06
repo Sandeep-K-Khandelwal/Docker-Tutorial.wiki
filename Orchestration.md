@@ -45,7 +45,6 @@
          * Once a node is drained, if we scale up the service by adding more replicas, the new tasks will not be assigned to drained node and will be assigned to only running and available nodes
          * `docker node update --availability drain <node name>` - Used to drain a node from cluster
          * `docker node update --availability active <node name>` - Used to make a node active in cluster
-
 * **Docker Inspect**
    * `docker inspect` command can be used to get detailed information about Docker objects
    * `docker inspect` can provide the information about following objects 
