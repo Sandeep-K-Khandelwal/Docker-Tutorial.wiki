@@ -163,9 +163,9 @@ docker swarm unlock <you need to provide the key>
   * An N manager cluster tolerates the loss of at most `(N-1)/2` nodes
   
 * **Running Manager-Only nodes in SWARM**
-  * By default manager node in SWAM works as worker node also 
-  * That means when service gets created than tasks might run on manager node also. Howeve, this is not recommended was
-  * We can drain the manager node in SWARM so that tasks don't run on the imager node 
+  * By default manager node in SWAM works as a worker node also 
+  * That means when a service gets created then tasks might run on the manager node also. However, this is not recommended
+  * We can drain the manager node in SWARM so that tasks don't run on the manager node 
   * `docker node update --availability drain <node_id>`
 
 * **Forcing new cluster**
@@ -173,7 +173,7 @@ docker swarm unlock <you need to provide the key>
 
 * **Docker System commands**
   * `docker system df` - Show docker disk usage
-  * `docker system events` - Get real time events from the server
+  * `docker system events` - Get real-time events from the server
   * `docker system info` - Display system-wide information
   * `docker system prune` - Remove unused data
 
