@@ -11,22 +11,26 @@
   * `kubectl get nodes` - will also return the list of nodes if we have config file with name `config` in `.kube` the directory in HOME dir 
 
 * **Commands**
-  * `kubectl run mywebserver --image=ngin` - Will create pod (one ngnix container) in each worker node
-  * `kubectl exec -it podname -- /bin/bash` - Will connect to pod
-  * `kubectl delete pod podname` - Will delete the pod but K8s will create another pod   
-  * `kubectl get pods` - Will list all running pods in the worker nodes  
+  * `kubectl run mywebserver --image=nginx` - Will create pod (one Nginx container) in one available worker node
+  * `kubectl exec -it podname -- /bin/bash` - Will connect to the pod
+  * `kubectl delete pod podname` - Will delete the pod 
+  * `kubectl delete pod --all` - Will delete all pods 
+  * `kubectl get pods` - Will list all running pods in the worker node where we are running the command 
   *  A pod in K8s represents group of one or more containers are some shared resources for those containers
 
 * **Understanding Kubernetes Objects**  
   * Kubernetes Objects is basically a record of intent that we pass to the Kubernetes cluster. Once we create the object, the Kubernetes system will constantly work to ensure that objects exist 
-  * There are various ways in which Kubernetes Object can  be defined 
+  * There are various ways in which Kubernetes Object can be defined 
     * using `kubectl` command 
     * Through configuration file written in YAML file 
       *  `kubectl apply -f <file_name>`
+  * Delete Kubernetes Object 
+      *  `kubectl delete -f <file_name>`
 
 * **ReplicaSet**  
-  * a ReplicaSet purpose is to maintain a stable set of replica pods running at any given time
+  * a ReplicaSet purpose is to maintain a stable set of replica pods running at any given time. If any of the pod is deleted, an new Pod will be created automatically.
   * `kind=ReplicaSet`
+  * `kubectl delete replicateset <replicaset_name>` to delete the repliccaset
 
 * **Deployments**
   * ReplicaSet works well in basic functionality like managing pods, scaling pods etc.
@@ -94,8 +98,9 @@
 
 * **Labels and Selectors**
   * Labels are key-value pairs that are attached to Kubernetes objects like pods - `kubectl label pods <pod_name> env=dev`
-  * Selectors allow us to filter objects based on  labels - `kubectl get pods -l env=dev`
-  * Display pods with abels - `kubectl get pods --show-label`
+  * Labels can be removed using `kubectl label pods <pod_name> env-`
+  * Selectors allow us to filter objects based on  labels - `kubectl get pods -l env=dev` or `kubectl get pods -l env!=dev`
+  * Display pods with labels attached - `kubectl get pods --show-label`
 
 * **Requests and Limits**
   * Requests ana limits are two ways in which we control the amount of resource that can be assigned to pod (resource like CPU and memory)
